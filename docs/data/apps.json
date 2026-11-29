@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:27:34.264Z",
+  "updatedAt": "2026-11-29T08:37:26.006Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -1999,7 +1999,9 @@
     "com.zjcs.android.kr",
     "com.arrowiq.logic.puzzle.game",
     "com.patistudio.milc4kakao",
-    "com.highbrow.games.tkr"
+    "com.highbrow.games.tkr",
+    "air.com.hypah.io.slither",
+    "com.zigzagame.tokyodebunkerpremium"
   ],
   "items": [
     {
@@ -2017,6 +2019,24 @@
       "developer": "highbrow",
       "icon": "https://play-lh.googleusercontent.com/FUHZszP0mBzes3aDaZSdJP6pO6p-9wP-9J7WAxvqM1-9BRgJFWNdGTvLMshJ2ehFECuo8UGgHFfaNmcXlhLV9_o=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.highbrow.games.tkr&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-29",
+      "isGame": true
+    },
+    {
+      "appId": "air.com.hypah.io.slither",
+      "title": "slither.io",
+      "developer": "Lowtech Studios",
+      "icon": "https://play-lh.googleusercontent.com/4yf89snCSgzj3uI-QM7q_Q96GOL4Yb4z1Q1Ys9lgzF9F0uLNC-sDqwZN7lvSCDi7Je2e7OiZ-8SiATbuojEEDA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=air.com.hypah.io.slither&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-29",
+      "isGame": true
+    },
+    {
+      "appId": "com.zigzagame.tokyodebunkerpremium",
+      "title": "도쿄 디벙커",
+      "developer": "ZigZaGame Inc.",
+      "icon": "https://play-lh.googleusercontent.com/tLQAtj0Sx8eWHydnQuNXAysn3uHuttkfYkkrbUA8jS0ewPohcOW1uPTT3XSEuGD1wi3pA_UiAVdxFfuS2uPK=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.zigzagame.tokyodebunkerpremium&hl=ko&gl=KR",
       "discoveredDate": "2026-11-29",
       "isGame": true
     },
@@ -5132,24 +5152,6 @@
       "icon": "https://play-lh.googleusercontent.com/4at1a5VLw-TdYu5F5mtrXTsO1z20BBAVLJpka1oDWE7zS1Xta_iySulIg0a8hPgoJ_bBcFDZnwyC8tOt6dVOToc",
       "url": "https://play.google.com/store/apps/details?id=com.ftt.msleague_gl&hl=ko&gl=KR",
       "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.fanatee.stop2",
-      "title": "Stop 2 - Word Trivia Game",
-      "developer": "Fanatee, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/tXBTC9XtnWNhJC5QYhL7-i6yYq1lTF8stbSmZSD0ApLZ31xTWBQvvuXAdPHw3ab1-4fyMlwAea1d0AhI34nVBg",
-      "url": "https://play.google.com/store/apps/details?id=com.fanatee.stop2&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "com.bitgate.curseofaros",
-      "title": "Curse of Aros - MMORPG",
-      "developer": "Bitgate, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/LyZ-ts_m4J9FSyf5fTcWQ88I1U3Ve7bkPnf3E2KaGAbL24LHg7afyBLsUaKMO_0xLnb7eBDxxUaWaas1h2FtzQ",
-      "url": "https://play.google.com/store/apps/details?id=com.bitgate.curseofaros&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
       "isGame": true
     },
     {
