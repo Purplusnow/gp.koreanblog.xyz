@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:50:15.614Z",
+  "updatedAt": "2026-11-29T00:27:34.264Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -1997,9 +1997,29 @@
     "com.lycq.kr.and",
     "com.yy.solitaire.farm.tripeaks",
     "com.zjcs.android.kr",
-    "com.arrowiq.logic.puzzle.game"
+    "com.arrowiq.logic.puzzle.game",
+    "com.patistudio.milc4kakao",
+    "com.highbrow.games.tkr"
   ],
   "items": [
+    {
+      "appId": "com.patistudio.milc4kakao",
+      "title": "아이러브커피",
+      "developer": "NEXTURE Corporation",
+      "icon": "https://play-lh.googleusercontent.com/X-fMSMlyGwDOWdN1i-xwl5RRNscMdr1aXwHBhR964x8QG_6TMuqb5HhtCPx4VcFV-CabtWY7HoHIWKcJODTX9w=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.patistudio.milc4kakao&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-29",
+      "isGame": true
+    },
+    {
+      "appId": "com.highbrow.games.tkr",
+      "title": "삼국지 GO! : 방치형 키우기 RPG",
+      "developer": "highbrow",
+      "icon": "https://play-lh.googleusercontent.com/FUHZszP0mBzes3aDaZSdJP6pO6p-9wP-9J7WAxvqM1-9BRgJFWNdGTvLMshJ2ehFECuo8UGgHFfaNmcXlhLV9_o=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.highbrow.games.tkr&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-29",
+      "isGame": true
+    },
     {
       "appId": "com.arrowiq.logic.puzzle.game",
       "title": "ArrowIQ: Logic Puzzle",
@@ -5112,24 +5132,6 @@
       "icon": "https://play-lh.googleusercontent.com/4at1a5VLw-TdYu5F5mtrXTsO1z20BBAVLJpka1oDWE7zS1Xta_iySulIg0a8hPgoJ_bBcFDZnwyC8tOt6dVOToc",
       "url": "https://play.google.com/store/apps/details?id=com.ftt.msleague_gl&hl=ko&gl=KR",
       "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.avalar.aone.epl.gp",
-      "title": "아발라: 그림자 전쟁",
-      "developer": "Enigma Publishing Limited",
-      "icon": "https://play-lh.googleusercontent.com/LnPpPmG0dD96jmJIrXWrIwA7Dn2O-4Z9pQKcYUQh6qZCo1b_g8JO9ydv470x6WkhlCrpOyNZq9DflhBmRbkqMA",
-      "url": "https://play.google.com/store/apps/details?id=com.avalar.aone.epl.gp&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "mmorpg.main",
-      "title": "Kakele Online - Pixel MMORPG",
-      "developer": "ViVa Games",
-      "icon": "https://play-lh.googleusercontent.com/KBJAU-gaX5RZHoCiGJyuF-50zxDUbjQ6_qR4tYN66kOaYx1cRV7ZHUnIP0bJZFwOGUP7iiGcolkB33CZyvaq",
-      "url": "https://play.google.com/store/apps/details?id=mmorpg.main&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
       "isGame": true
     },
     {
