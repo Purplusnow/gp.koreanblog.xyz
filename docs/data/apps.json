@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:58:44.130Z",
+  "updatedAt": "2026-11-30T07:56:25.308Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2001,9 +2001,29 @@
     "com.patistudio.milc4kakao",
     "com.highbrow.games.tkr",
     "air.com.hypah.io.slither",
-    "com.zigzagame.tokyodebunkerpremium"
+    "com.zigzagame.tokyodebunkerpremium",
+    "com.Eclipse.Neuphoria",
+    "group.theorigin.themaxlevelreturner"
   ],
   "items": [
+    {
+      "appId": "com.Eclipse.Neuphoria",
+      "title": "뉴포리아: 서바이벌",
+      "developer": "AIMED",
+      "icon": "https://play-lh.googleusercontent.com/3b8UjwQWEKtOkO9FbxOnMmUWm2jrhlkUEL5twAuTCEp2m0QpXl6rvw4jpAC6G92cMwt_cJBn_NVLDCHnMAlFOQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.Eclipse.Neuphoria&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-30",
+      "isGame": true
+    },
+    {
+      "appId": "group.theorigin.themaxlevelreturner",
+      "title": "나 혼자 만렙 키우기",
+      "developer": "Punchline Games Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/KEpVB7Gj5xlgVMfSumuCDSTR2sFWN1u9JtNIOJLKApkMqxp0qGqKHP_McJo42f-qzFWfuD0fbmjG7S56_jB5qf4=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=group.theorigin.themaxlevelreturner&hl=ko&gl=KR",
+      "discoveredDate": "2026-11-30",
+      "isGame": true
+    },
     {
       "appId": "com.patistudio.milc4kakao",
       "title": "아이러브커피",
@@ -5152,24 +5172,6 @@
       "icon": "https://play-lh.googleusercontent.com/4at1a5VLw-TdYu5F5mtrXTsO1z20BBAVLJpka1oDWE7zS1Xta_iySulIg0a8hPgoJ_bBcFDZnwyC8tOt6dVOToc",
       "url": "https://play.google.com/store/apps/details?id=com.ftt.msleague_gl&hl=ko&gl=KR",
       "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.ChickMania.Carrom",
-      "title": "Carrom - Online pool game",
-      "developer": "ChickMania",
-      "icon": "https://play-lh.googleusercontent.com/mfcvSezwCrFuOE_-w-yzIyktDOpcGkMWlZ55pmXdxqQ7JcfZgURKDiHv_wsk8YwEcOex0kbQ7556h8u1sYvAog",
-      "url": "https://play.google.com/store/apps/details?id=com.ChickMania.Carrom&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "com.casualino.mancala",
-      "title": "Mancala Game Online",
-      "developer": "Casualino Games",
-      "icon": "https://play-lh.googleusercontent.com/CFlMThzXj_CNI4qbLq-f2QrYqen8_66nB8Nj1czocIiX34Jx3yKFw2xL1uoS7leIYNgJcIPflLo-ga8VkGPSAw",
-      "url": "https://play.google.com/store/apps/details?id=com.casualino.mancala&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
       "isGame": true
     },
     {
