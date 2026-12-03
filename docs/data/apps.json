@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:47:29.495Z",
+  "updatedAt": "2026-12-03T11:18:25.337Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2003,9 +2003,49 @@
     "air.com.hypah.io.slither",
     "com.zigzagame.tokyodebunkerpremium",
     "com.Eclipse.Neuphoria",
-    "group.theorigin.themaxlevelreturner"
+    "group.theorigin.themaxlevelreturner",
+    "net.gameduo.el",
+    "com.lilithgame.hgame.gp.kr",
+    "com.moviestarplanet.msp2",
+    "com.smartfunapps.crazydiner"
   ],
   "items": [
+    {
+      "appId": "net.gameduo.el",
+      "title": "일랜시아 모바일",
+      "developer": "Gameduo",
+      "icon": "https://play-lh.googleusercontent.com/MMnwy9qXmwDWu4r9yVsbnoq3h5yyAkrZCIzhE_AugWoF-3EgsqnpmCU2pMFIS5ztETsQ-aJiCtCarQNOZIt9bQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=net.gameduo.el&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-03",
+      "isGame": true
+    },
+    {
+      "appId": "com.lilithgame.hgame.gp.kr",
+      "title": "AFK 아레나",
+      "developer": "LilithGames",
+      "icon": "https://play-lh.googleusercontent.com/i6T-Qy1TmDODDkThG5jtIRaJ0ksfJRA0MA1UIXjJA9wQURjtTVlj0XchFnXgS3bNJMl_zod4I7fqQ7V8L7aLGg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp.kr&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-03",
+      "isGame": true
+    },
+    {
+      "appId": "com.moviestarplanet.msp2",
+      "title": "MovieStarPlanet 2",
+      "developer": "MovieStarPlanet ApS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZIHOZ0QKo5gcnycgOdF4KUvb42cJ2eEWMZ0CROKLM6McDsCyCD7NUhcKHScQWI7U5JCHDcS68nRVMrMPGo0DTgAL_mcA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.moviestarplanet.msp2&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-03",
+      "isGame": true
+    },
+    {
+      "appId": "com.smartfunapps.crazydiner",
+      "title": "Crazy Diner: ASMR Cooking",
+      "developer": "Smart Fun Casual Games",
+      "icon": "https://play-lh.googleusercontent.com/kY9-5ctVtIIn4K-AWfn8qorrAbNOlqHV06tAjJR-Jdy7H5jz16bpZZL-BVfHfcTTak4PPwHnE_sce1RhqJhz=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.smartfunapps.crazydiner&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-03",
+      "isGame": true
+    },
     {
       "appId": "com.Eclipse.Neuphoria",
       "title": "뉴포리아: 서바이벌",
@@ -5172,42 +5212,6 @@
       "icon": "https://play-lh.googleusercontent.com/4at1a5VLw-TdYu5F5mtrXTsO1z20BBAVLJpka1oDWE7zS1Xta_iySulIg0a8hPgoJ_bBcFDZnwyC8tOt6dVOToc",
       "url": "https://play.google.com/store/apps/details?id=com.ftt.msleague_gl&hl=ko&gl=KR",
       "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.hitrock.hideonline",
-      "title": "Hide Online: Prop Hunt",
-      "developer": "Hitrock",
-      "icon": "https://play-lh.googleusercontent.com/vDsBHBrTA_E91eWw-ptyP_2WW-75nYWQcOdymbS__zxUqFfqTT5bbMW1VFlTZAl4YTTPXxGcpJa7nM3ozdAwdjo",
-      "url": "https://play.google.com/store/apps/details?id=com.hitrock.hideonline&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "com.werewolfapps.online",
-      "title": "Wolvesville - Werewolf Online",
-      "developer": "Wolvesville GmbH & Co. KG",
-      "icon": "https://play-lh.googleusercontent.com/Rbzf9fh9dc4IzOi78di3mMM_OZtx8RFGq8NNDc68drhKpsTuXdedQygFqYx_FLPPZcu3sQTXn_zql4O1SyCXwg",
-      "url": "https://play.google.com/store/apps/details?id=com.werewolfapps.online&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "find.differences.online.puzzle.games",
-      "title": "차이점찾기: 46,000개 이상의 HD 이미지",
-      "developer": "Guru Puzzle Game",
-      "icon": "https://play-lh.googleusercontent.com/o3ZvKMWtAiRFWQ0aeUQT52TE5kL6ElCO3yT2WoE9Vglyp1_Jg7bapBRPo5fM9_mkvzPV1MeHHUP7DfUoOcIIRVY",
-      "url": "https://play.google.com/store/apps/details?id=find.differences.online.puzzle.games&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
-      "isGame": true
-    },
-    {
-      "appId": "com.xmonetize.quizzland",
-      "title": "QuizzLand: 짜릿한 모바일 상식퀴즈 게임",
-      "developer": "Quiz & Trivia Games by Mno Go Apps",
-      "icon": "https://play-lh.googleusercontent.com/OWKOL5jvh-PwZCtsGTservGEXCHNadYJlYFyenAZ0uLNT3ue0816RgG7fwYVnL8XN2L73lPGE1Qe_CYXvsIkBw",
-      "url": "https://play.google.com/store/apps/details?id=com.xmonetize.quizzland&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-15",
       "isGame": true
     },
     {
