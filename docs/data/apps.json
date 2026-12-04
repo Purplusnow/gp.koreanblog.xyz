@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:52:53.156Z",
+  "updatedAt": "2026-12-04T23:48:27.710Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2007,9 +2007,49 @@
     "net.gameduo.el",
     "com.lilithgame.hgame.gp.kr",
     "com.moviestarplanet.msp2",
-    "com.smartfunapps.crazydiner"
+    "com.smartfunapps.crazydiner",
+    "com.bandai.digimonalysionw",
+    "com.bitodd.vortex",
+    "com.funtaptic.spacerockbreaker",
+    "com.zozicgames.kingswordidle"
   ],
   "items": [
+    {
+      "appId": "com.bandai.digimonalysionw",
+      "title": "DIGIMON ALYSION",
+      "developer": "BANDAI CO.,LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYSK0KjjX298RotC5rjXneyua9apFL1TXLp_867fg8TWpYYRSUZIRp1_IavR7luvnNGRYmKjSxuDvN1jjgbOrtRJtc4wqjM=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.bandai.digimonalysionw&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-05",
+      "isGame": true
+    },
+    {
+      "appId": "com.bitodd.vortex",
+      "title": "필드데이",
+      "developer": "BIT ODD",
+      "icon": "https://play-lh.googleusercontent.com/rJuHZVi35QDOCLhT3AhnpE9zXZzoTbiSo9SOpX0bU1wSJgwHMNBhi3at3nJWmUdUF6OZgYF-hzqxMuoossOtIc0=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.bitodd.vortex&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-05",
+      "isGame": true
+    },
+    {
+      "appId": "com.funtaptic.spacerockbreaker",
+      "title": "Space Rock Breaker",
+      "developer": "Funtaptic",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphath3VvIw3IX_GLNqLkoPUpGQ3MzgJL4VmM-h60vROOUVVH33KtRGn65K5YY8WO0t5oAWdqwaxynyq1l2MrzHGDd6_VfnaN=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.funtaptic.spacerockbreaker&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-05",
+      "isGame": true
+    },
+    {
+      "appId": "com.zozicgames.kingswordidle",
+      "title": "왕검 키우기 : 방치형 RPG",
+      "developer": "Zozic Games Inc.",
+      "icon": "https://play-lh.googleusercontent.com/xzw3LunUJcYXU-g7cjbYvRB7hbtjtUBibc8x45W8sihJQ0LVF4n_daYRD4CIr34KcL1xX2w6ZmoY3Uvfb1-yEA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.zozicgames.kingswordidle&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-05",
+      "isGame": true
+    },
     {
       "appId": "net.gameduo.el",
       "title": "일랜시아 모바일",
@@ -5176,42 +5216,6 @@
       "icon": "https://play-lh.googleusercontent.com/2Rp2zdzjO0ijMLNIfQRL__KitlgoLj0bh13d3JDslcjtoBqEusXc3yRdqtuyRvBmf7_YTAfDN1UPoHO2-7Ytyg",
       "url": "https://play.google.com/store/apps/details?id=com.igg.android.mythicheroes&hl=ko&gl=KR",
       "discoveredDate": "2026-08-17",
-      "isGame": true
-    },
-    {
-      "appId": "com.bbumgames.rummystars",
-      "title": "Gin Rummy Stars - Card Game",
-      "developer": "Beach Bum Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/4PVxa1nhlvhiNlyfBxjA6kQqVhxBgbmcNb3nnCn15dK3HO9XySpdYXzQpId5DKxzOywv_a_xmY2KzgHwZ4Cs8XY",
-      "url": "https://play.google.com/store/apps/details?id=com.bbumgames.rummystars&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.wg.wowslegends",
-      "title": "월드 오브 워쉽 레전드 — 해군 전함 전쟁 게임",
-      "developer": "Wargaming Group",
-      "icon": "https://play-lh.googleusercontent.com/sPNzsV7oCX6euxAmUG8X0iwmOksjfZCXVAZIRftB8NNwnN-Jfk2Rtt6kdAUw68MVPeH0_MlnLoE-Lb6Cea-oFQ",
-      "url": "https://play.google.com/store/apps/details?id=com.wg.wowslegends&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.ilmfinity.evocreo_2",
-      "title": "EvoCreo 2: 턴제 몬스터 RPG",
-      "developer": "ilmfinity - Creator of Monster Adventure Games",
-      "icon": "https://play-lh.googleusercontent.com/zTm_92IUDu1UkWCHrICgmigFoOy5ZeJNvz5ISCNOUaoCuO4EPC142Vg3AIF1rWHHZx_IrPc1tJOiNfTDjn7B",
-      "url": "https://play.google.com/store/apps/details?id=com.ilmfinity.evocreo_2&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-16",
-      "isGame": true
-    },
-    {
-      "appId": "com.ftt.msleague_gl",
-      "title": "몬스터슈퍼리그",
-      "developer": "Smart Study Games",
-      "icon": "https://play-lh.googleusercontent.com/4at1a5VLw-TdYu5F5mtrXTsO1z20BBAVLJpka1oDWE7zS1Xta_iySulIg0a8hPgoJ_bBcFDZnwyC8tOt6dVOToc",
-      "url": "https://play.google.com/store/apps/details?id=com.ftt.msleague_gl&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-16",
       "isGame": true
     },
     {
