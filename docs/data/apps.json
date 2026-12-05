@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:03:16.078Z",
+  "updatedAt": "2026-12-05T23:09:12.955Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2013,7 +2013,8 @@
     "com.funtaptic.spacerockbreaker",
     "com.zozicgames.kingswordidle",
     "com.moonactive.realitybay",
-    "com.qookkagames.sgzzqb.gp.kr"
+    "com.qookkagames.sgzzqb.gp.kr",
+    "com.grandgames.catblockjam"
   ],
   "items": [
     {
@@ -2022,6 +2023,15 @@
       "developer": "QOOKKA GAMES",
       "icon": "https://play-lh.googleusercontent.com/MG3gYUW78RYs1URiJO7s5EqGZ8rt6MaMUJcQsskf4VJkA5OcQzMqtCVYltXvt4VZ4dxDCyaYHdEDJA0qIJHFQTk=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.kr&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-06",
+      "isGame": true
+    },
+    {
+      "appId": "com.grandgames.catblockjam",
+      "title": "Block Out! - 컬러 정렬 퍼즐",
+      "developer": "Grand Games A.Ş.",
+      "icon": "https://play-lh.googleusercontent.com/JgD4PuYhmjs0poBoJ-qZrIKKKgIvLqLZ5ouOYjJHZa2cePVlPtA9xUA02hj8v-nAVJGuOEUwHYL4uARhsryxPv4=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.grandgames.catblockjam&hl=ko&gl=KR",
       "discoveredDate": "2026-12-06",
       "isGame": true
     },
@@ -5200,15 +5210,6 @@
       "icon": "https://play-lh.googleusercontent.com/bmp4DZHaD3WyKAAls4OdlIGFtnAm6DrDWIG0SVW4UxrSwsKpc_hxHovgtN8eisJe3rX_nyZ8-x2yzY-GfCQ8",
       "url": "https://play.google.com/store/apps/details?id=com.gosugames.cloud.google&hl=ko&gl=KR",
       "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.puzzle1studio.go.brickoutshoottheball",
-      "title": "브릭 아웃 - 클래식 벽돌깨기",
-      "developer": "Puzzle1Studio",
-      "icon": "https://play-lh.googleusercontent.com/2jsYr9d_pAKTNyJHJBhUsasv-IJaAJBURKgW_stKaJ-T5E2DYDADnzGrAgx6GVRKdS_IVeKAYLhp7u9PAsjGLLY",
-      "url": "https://play.google.com/store/apps/details?id=com.puzzle1studio.go.brickoutshoottheball&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-17",
       "isGame": true
     },
     {
