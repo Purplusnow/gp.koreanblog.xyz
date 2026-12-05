@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:28:06.071Z",
+  "updatedAt": "2026-12-05T17:03:16.078Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2012,9 +2012,19 @@
     "com.bitodd.vortex",
     "com.funtaptic.spacerockbreaker",
     "com.zozicgames.kingswordidle",
-    "com.moonactive.realitybay"
+    "com.moonactive.realitybay",
+    "com.qookkagames.sgzzqb.gp.kr"
   ],
   "items": [
+    {
+      "appId": "com.qookkagames.sgzzqb.gp.kr",
+      "title": "삼국지 전기판",
+      "developer": "QOOKKA GAMES",
+      "icon": "https://play-lh.googleusercontent.com/MG3gYUW78RYs1URiJO7s5EqGZ8rt6MaMUJcQsskf4VJkA5OcQzMqtCVYltXvt4VZ4dxDCyaYHdEDJA0qIJHFQTk=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.kr&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-06",
+      "isGame": true
+    },
     {
       "appId": "com.bandai.digimonalysionw",
       "title": "DIGIMON ALYSION",
@@ -5190,15 +5200,6 @@
       "icon": "https://play-lh.googleusercontent.com/bmp4DZHaD3WyKAAls4OdlIGFtnAm6DrDWIG0SVW4UxrSwsKpc_hxHovgtN8eisJe3rX_nyZ8-x2yzY-GfCQ8",
       "url": "https://play.google.com/store/apps/details?id=com.gosugames.cloud.google&hl=ko&gl=KR",
       "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.gamespark.topking.gp",
-      "title": "탑 로드",
-      "developer": "GAME SPARK",
-      "icon": "https://play-lh.googleusercontent.com/F9Nk01jBia2OZFGndBuTP-rJ-ThbicTHpxJj3iZIk-M1-V8qFhVuVQWYAG_zCuggkiRXHrfqyU5XwZPhAJyAfA",
-      "url": "https://play.google.com/store/apps/details?id=com.gamespark.topking.gp&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-17",
       "isGame": true
     },
     {
