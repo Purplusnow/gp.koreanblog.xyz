@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:48:27.710Z",
+  "updatedAt": "2026-12-05T07:28:06.071Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2011,7 +2011,8 @@
     "com.bandai.digimonalysionw",
     "com.bitodd.vortex",
     "com.funtaptic.spacerockbreaker",
-    "com.zozicgames.kingswordidle"
+    "com.zozicgames.kingswordidle",
+    "com.moonactive.realitybay"
   ],
   "items": [
     {
@@ -2047,6 +2048,15 @@
       "developer": "Zozic Games Inc.",
       "icon": "https://play-lh.googleusercontent.com/xzw3LunUJcYXU-g7cjbYvRB7hbtjtUBibc8x45W8sihJQ0LVF4n_daYRD4CIr34KcL1xX2w6ZmoY3Uvfb1-yEA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.zozicgames.kingswordidle&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-05",
+      "isGame": true
+    },
+    {
+      "appId": "com.moonactive.realitybay",
+      "title": "Reality Bay: 머지 & 디스커버",
+      "developer": "Moon Active",
+      "icon": "https://play-lh.googleusercontent.com/ZAnIv77iokgZQSevPL1NHwwHAUGWlre5tPOs77bpqCi6FqF7XW7o3ZZtOYukL4zIkJ5yglXHB2WJO3ak8wfn2Rc=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.moonactive.realitybay&hl=ko&gl=KR",
       "discoveredDate": "2026-12-05",
       "isGame": true
     },
@@ -5180,15 +5190,6 @@
       "icon": "https://play-lh.googleusercontent.com/bmp4DZHaD3WyKAAls4OdlIGFtnAm6DrDWIG0SVW4UxrSwsKpc_hxHovgtN8eisJe3rX_nyZ8-x2yzY-GfCQ8",
       "url": "https://play.google.com/store/apps/details?id=com.gosugames.cloud.google&hl=ko&gl=KR",
       "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.sadpanda.mobile.blushblush.google",
-      "title": "Blush Blush - Idle Otome Game",
-      "developer": "Sad Panda Studios Ltd",
-      "icon": "https://play-lh.googleusercontent.com/NMxyMnc0-TE_VdXWuZZ7S2m4S1kRakO8Nnfk5Jieu3E-pvdi6EtjX6uHt8sbuU9AwsvmxVObmexrF92243bhew",
-      "url": "https://play.google.com/store/apps/details?id=com.sadpanda.mobile.blushblush.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-17",
       "isGame": true
     },
     {
