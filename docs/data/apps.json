@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:09:12.955Z",
+  "updatedAt": "2026-12-06T07:14:49.133Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2014,7 +2014,9 @@
     "com.zozicgames.kingswordidle",
     "com.moonactive.realitybay",
     "com.qookkagames.sgzzqb.gp.kr",
-    "com.grandgames.catblockjam"
+    "com.grandgames.catblockjam",
+    "io.burgermonster.outpick.stk",
+    "com.abocado.honeydew"
   ],
   "items": [
     {
@@ -2032,6 +2034,24 @@
       "developer": "Grand Games A.Ş.",
       "icon": "https://play-lh.googleusercontent.com/JgD4PuYhmjs0poBoJ-qZrIKKKgIvLqLZ5ouOYjJHZa2cePVlPtA9xUA02hj8v-nAVJGuOEUwHYL4uARhsryxPv4=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.grandgames.catblockjam&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-06",
+      "isGame": true
+    },
+    {
+      "appId": "io.burgermonster.outpick.stk",
+      "title": "스텔라 나이츠: 픽셀 수집형 RPG",
+      "developer": "CookApps",
+      "icon": "https://play-lh.googleusercontent.com/nq8Pc49Xv4MPFx2_4AMaaNjcWTtXxE4bCNjy6XDapRnj2MwCRdmLRirTjGnbvdq7sUE8Hu_y5Jug3I0g5fWV=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=io.burgermonster.outpick.stk&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-06",
+      "isGame": true
+    },
+    {
+      "appId": "com.abocado.honeydew",
+      "title": "트롤입니다만? : 방치형 키우기",
+      "developer": "Abocado",
+      "icon": "https://play-lh.googleusercontent.com/hkFWq9AceOhBp7THAP4vhA1F6yUw4auI4v9k15QcBBROLJ3NiT47aUWY6f6HuRDFkWEpazmqB7VnT3WlDjPA8g=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.abocado.honeydew&hl=ko&gl=KR",
       "discoveredDate": "2026-12-06",
       "isGame": true
     },
@@ -5159,15 +5179,6 @@
       "isGame": true
     },
     {
-      "appId": "com.world.war.defence",
-      "title": "WWII 디펜스: RTS 육군 전략",
-      "developer": "Azur Interactive Games Limited",
-      "icon": "https://play-lh.googleusercontent.com/awPQBQU5ZRd4hG8nZinnhKk8ry6nxCRVNnTt5iuK4bKt3GNK9QMiMw9h19xHZ18L4YvkY86-WeVmaoaFqRNz",
-      "url": "https://play.google.com/store/apps/details?id=com.world.war.defence&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
       "appId": "com.gamovation.chessclubpilot",
       "title": "체스 클럽 - 체스 보드 게임",
       "developer": "GamoVation",
@@ -5210,15 +5221,6 @@
       "icon": "https://play-lh.googleusercontent.com/bmp4DZHaD3WyKAAls4OdlIGFtnAm6DrDWIG0SVW4UxrSwsKpc_hxHovgtN8eisJe3rX_nyZ8-x2yzY-GfCQ8",
       "url": "https://play.google.com/store/apps/details?id=com.gosugames.cloud.google&hl=ko&gl=KR",
       "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.igg.android.mythicheroes",
-      "title": "미틱 히어로즈",
-      "developer": "IGG.COM",
-      "icon": "https://play-lh.googleusercontent.com/2Rp2zdzjO0ijMLNIfQRL__KitlgoLj0bh13d3JDslcjtoBqEusXc3yRdqtuyRvBmf7_YTAfDN1UPoHO2-7Ytyg",
-      "url": "https://play.google.com/store/apps/details?id=com.igg.android.mythicheroes&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-17",
       "isGame": true
     },
     {
