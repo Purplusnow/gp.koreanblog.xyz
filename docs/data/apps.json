@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:58:42.981Z",
+  "updatedAt": "2026-12-06T23:14:01.931Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2016,9 +2016,29 @@
     "com.qookkagames.sgzzqb.gp.kr",
     "com.grandgames.catblockjam",
     "io.burgermonster.outpick.stk",
-    "com.abocado.honeydew"
+    "com.abocado.honeydew",
+    "com.SecretModeLimited.EverythingisCrab",
+    "com.miniclip.crime1"
   ],
   "items": [
+    {
+      "appId": "com.SecretModeLimited.EverythingisCrab",
+      "title": "에브리씽 이즈 크랩",
+      "developer": "Secret Mode Ltd",
+      "icon": "https://play-lh.googleusercontent.com/-jd0sCflSAE8v2ZHFgM_jrlLDDns6JWGYQ4CtfFyIODOmJGjH5rdSzO-aoAIhd3RbKUfSm1SjJxUvYonp5e9eXo=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.SecretModeLimited.EverythingisCrab&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-07",
+      "isGame": true
+    },
+    {
+      "appId": "com.miniclip.crime1",
+      "title": "Pure Crime: Gangster City RP",
+      "developer": "Miniclip.com",
+      "icon": "https://play-lh.googleusercontent.com/6MTnbcD6qdNUBKhjc4AbM-jACIchXRUTEVtzh1nOicSe8xJuZVST-nxaFRFQKs7-pD6ribzV-WVwga_y7LEF=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.miniclip.crime1&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-07",
+      "isGame": true
+    },
     {
       "appId": "com.qookkagames.sgzzqb.gp.kr",
       "title": "삼국지 전기판",
@@ -5176,24 +5196,6 @@
       "icon": "https://play-lh.googleusercontent.com/Nl2Q5rxBu0jVKk1ApMGsai-hGg0iaC7R-GupFEj-N9hQcSI9YbFTKnxzJ57AOVF3sOzlbgULGvieA_j_nC05nA",
       "url": "https://play.google.com/store/apps/details?id=com.nexus.frostkingdom&hl=ko&gl=KR",
       "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.gamovation.chessclubpilot",
-      "title": "체스 클럽 - 체스 보드 게임",
-      "developer": "GamoVation",
-      "icon": "https://play-lh.googleusercontent.com/Xr_i4rqTeq5JkId_A2ZTcQXZKGZ-IWlTm6MR-fPnnCEC7yAsPWpxZOo4BDnZigCyrozIm5Pi-Qjq5ZSIfX-0",
-      "url": "https://play.google.com/store/apps/details?id=com.gamovation.chessclubpilot&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.yoyaworld.sparkle",
-      "title": "YoYa Sparkle: Style Pop",
-      "developer": "YoYa World",
-      "icon": "https://play-lh.googleusercontent.com/p8-BaCjUpkQpVNEZmtMdBOlNI7VKwtAzlGRuN2lHqZByjb5QAcR7iNrOpTr6b63zEB3KajI0C29ZP6ZP_t-cEg",
-      "url": "https://play.google.com/store/apps/details?id=com.yoyaworld.sparkle&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
       "isGame": true
     },
     {
