@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:49:51.917Z",
+  "updatedAt": "2026-12-07T21:43:28.345Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2019,9 +2019,29 @@
     "com.abocado.honeydew",
     "com.SecretModeLimited.EverythingisCrab",
     "com.miniclip.crime1",
-    "jp.konami.wecc"
+    "jp.konami.wecc",
+    "com.mobirix.extfdf2",
+    "com.ndemiccreations.afterinc"
   ],
   "items": [
+    {
+      "appId": "com.mobirix.extfdf2",
+      "title": "포탈팡 디펜스",
+      "developer": "mobirix",
+      "icon": "https://play-lh.googleusercontent.com/K7535M3lbij8WEz5RGjMoGEeSHdPCpe3oAddSIAzQ2BRfh-R4p-124kLaIvqxx-gA1ab_PYvl1P6KWDle5-INg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.mobirix.extfdf2&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-08",
+      "isGame": true
+    },
+    {
+      "appId": "com.ndemiccreations.afterinc",
+      "title": "재건 주식회사",
+      "developer": "Ndemic Creations",
+      "icon": "https://play-lh.googleusercontent.com/coBQxYtCNuJw2yleGESROZmlA_6xa7YsAOLDCnqAo9v9mG3jf4PL6AwfVbzSU0xA9lN1OkFsH0xTeF1BtNX4=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.ndemiccreations.afterinc&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-08",
+      "isGame": true
+    },
     {
       "appId": "com.SecretModeLimited.EverythingisCrab",
       "title": "에브리씽 이즈 크랩",
@@ -5206,24 +5226,6 @@
       "icon": "https://play-lh.googleusercontent.com/Nl2Q5rxBu0jVKk1ApMGsai-hGg0iaC7R-GupFEj-N9hQcSI9YbFTKnxzJ57AOVF3sOzlbgULGvieA_j_nC05nA",
       "url": "https://play.google.com/store/apps/details?id=com.nexus.frostkingdom&hl=ko&gl=KR",
       "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.wanda.jojo.gp.global",
-      "title": "죠죠의 기묘한 모험: 골든 스피릿",
-      "developer": "Wanda Cinemas Games",
-      "icon": "https://play-lh.googleusercontent.com/hjTS4jkjAub0T_kWpD1igt2ve3p_at2E1zOz0Un63W-XhF6I7N55Qc75w_qBSeqHr_5H672nu45CIGl1CuF_yQ",
-      "url": "https://play.google.com/store/apps/details?id=com.wanda.jojo.gp.global&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
-      "isGame": true
-    },
-    {
-      "appId": "com.gosugames.cloud.google",
-      "title": "혼(Horn)",
-      "developer": "GAMEADE",
-      "icon": "https://play-lh.googleusercontent.com/bmp4DZHaD3WyKAAls4OdlIGFtnAm6DrDWIG0SVW4UxrSwsKpc_hxHovgtN8eisJe3rX_nyZ8-x2yzY-GfCQ8",
-      "url": "https://play.google.com/store/apps/details?id=com.gosugames.cloud.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
       "isGame": true
     },
     {
