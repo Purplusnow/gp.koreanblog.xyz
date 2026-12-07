@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:14:01.931Z",
+  "updatedAt": "2026-12-07T07:49:51.917Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2018,7 +2018,8 @@
     "io.burgermonster.outpick.stk",
     "com.abocado.honeydew",
     "com.SecretModeLimited.EverythingisCrab",
-    "com.miniclip.crime1"
+    "com.miniclip.crime1",
+    "jp.konami.wecc"
   ],
   "items": [
     {
@@ -2036,6 +2037,15 @@
       "developer": "Miniclip.com",
       "icon": "https://play-lh.googleusercontent.com/6MTnbcD6qdNUBKhjc4AbM-jACIchXRUTEVtzh1nOicSe8xJuZVST-nxaFRFQKs7-pD6ribzV-WVwga_y7LEF=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.miniclip.crime1&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-07",
+      "isGame": true
+    },
+    {
+      "appId": "jp.konami.wecc",
+      "title": "eFootball™  CHAMPION SQUADS",
+      "developer": "KONAMI",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbNkvRuHvppoDH0pwK2uTmfoj4YSpROVVBO5rKbcHeIBmsss0PZPRSniyWAr6yJUnBZxHXaskaBLctpXXqYL_7PMxy0y3s=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=jp.konami.wecc&hl=ko&gl=KR",
       "discoveredDate": "2026-12-07",
       "isGame": true
     },
@@ -5196,15 +5206,6 @@
       "icon": "https://play-lh.googleusercontent.com/Nl2Q5rxBu0jVKk1ApMGsai-hGg0iaC7R-GupFEj-N9hQcSI9YbFTKnxzJ57AOVF3sOzlbgULGvieA_j_nC05nA",
       "url": "https://play.google.com/store/apps/details?id=com.nexus.frostkingdom&hl=ko&gl=KR",
       "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "vng.sniper.shooting3d.zombie",
-      "title": "Sniper Zombie 3D Game",
-      "developer": "VNGGames Studios",
-      "icon": "https://play-lh.googleusercontent.com/WZeypn8wNjjmPe0HS9-lvNGcwiLEPjhadT584vZ0HHhpD4XTv-bQHqLk5cMxC0vtxaonqbO2szz8dv71SHPL",
-      "url": "https://play.google.com/store/apps/details?id=vng.sniper.shooting3d.zombie&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-18",
       "isGame": true
     },
     {
