@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:43:28.345Z",
+  "updatedAt": "2026-12-08T07:33:30.971Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2021,7 +2021,8 @@
     "com.miniclip.crime1",
     "jp.konami.wecc",
     "com.mobirix.extfdf2",
-    "com.ndemiccreations.afterinc"
+    "com.ndemiccreations.afterinc",
+    "com.superrabbitgames.globalminicrafts"
   ],
   "items": [
     {
@@ -2039,6 +2040,15 @@
       "developer": "Ndemic Creations",
       "icon": "https://play-lh.googleusercontent.com/coBQxYtCNuJw2yleGESROZmlA_6xa7YsAOLDCnqAo9v9mG3jf4PL6AwfVbzSU0xA9lN1OkFsH0xTeF1BtNX4=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.ndemiccreations.afterinc&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-08",
+      "isGame": true
+    },
+    {
+      "appId": "com.superrabbitgames.globalminicrafts",
+      "title": "행성파괴 냥냐냥: 머지 서바이버",
+      "developer": "Veroplay",
+      "icon": "https://play-lh.googleusercontent.com/ORkpDnEaS09jpXY2XZg_RUBDWkvKKziYShIuT1NrJMohGkpS-XsgIFwvGY1H09tIpXALMEvBnisKWmy_XbR8RA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.superrabbitgames.globalminicrafts&hl=ko&gl=KR",
       "discoveredDate": "2026-12-08",
       "isGame": true
     },
@@ -5001,15 +5011,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.mobirix.hamdoku",
-      "title": "햄도쿠: 스도쿠 논리 퍼즐",
-      "developer": "mobirix",
-      "icon": "https://play-lh.googleusercontent.com/HvaC1AUqgPwlEq9or0Vyp-BlnXkjKNe28BZzI39Dkqw-BU5Er40rXdRXgEQ8dj44wCt2m7WC6INI-ehsJfuJpls",
-      "url": "https://play.google.com/store/apps/details?id=com.mobirix.hamdoku&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
