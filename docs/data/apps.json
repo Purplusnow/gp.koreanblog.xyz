@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:14:59.171Z",
+  "updatedAt": "2026-12-09T05:32:27.467Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2022,9 +2022,19 @@
     "jp.konami.wecc",
     "com.mobirix.extfdf2",
     "com.ndemiccreations.afterinc",
-    "com.superrabbitgames.globalminicrafts"
+    "com.superrabbitgames.globalminicrafts",
+    "com.CircleGames.TidyRoom"
   ],
   "items": [
+    {
+      "appId": "com.CircleGames.TidyRoom",
+      "title": "방 정리하기!",
+      "developer": "Circle Games Teknoloji A.Ş.",
+      "icon": "https://play-lh.googleusercontent.com/M4aXiHtd0q_GWpqXwBhYwsY3KakFAtGP6Sd4Yu9NBmVhjWL9GZ4T4jG8cppqtPmtg8F8N1KQebQvIymfGbYzZg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-09",
+      "isGame": true
+    },
     {
       "appId": "com.mobirix.extfdf2",
       "title": "포탈팡 디펜스",
@@ -5011,15 +5021,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.nexon.azurpromilia",
-      "title": "아주르 프로밀리아",
-      "developer": "NEXON Company",
-      "icon": "https://play-lh.googleusercontent.com/3RQcMLdaNzl3OpgQPr3cnwwbFeVyZq_iE3bmh7cs9f9YUZnl07MtWxCcKAsfRhrt47DFFAl1IQvyp2CRYIyN1cY",
-      "url": "https://play.google.com/store/apps/details?id=com.nexon.azurpromilia&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
