@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:36:22.780Z",
+  "updatedAt": "2026-12-10T09:23:43.352Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2023,9 +2023,19 @@
     "com.mobirix.extfdf2",
     "com.ndemiccreations.afterinc",
     "com.superrabbitgames.globalminicrafts",
-    "com.CircleGames.TidyRoom"
+    "com.CircleGames.TidyRoom",
+    "com.rotatelab.cubeblast"
   ],
   "items": [
+    {
+      "appId": "com.rotatelab.cubeblast",
+      "title": "Cube Land Puzzle Game",
+      "developer": "Rotatelab Yazilim ve Bilisim A.S.",
+      "icon": "https://play-lh.googleusercontent.com/OxZ_l4qJpJOVmuCiGAXBXSMA5EyJZsjik90OkXbbXCQjDW7ho99Rr2f7YjWxjidw1VTdM22d3XtUbTqV6eegxuc=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-10",
+      "isGame": true
+    },
     {
       "appId": "com.CircleGames.TidyRoom",
       "title": "방 정리하기!",
@@ -5021,15 +5031,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.superpixel.scrap",
-      "title": "고물 히어로",
-      "developer": "SUPERBOX Inc",
-      "icon": "https://play-lh.googleusercontent.com/wsShyiBht7Y2eDceCY4ZnsLQuDIU23zoRuMvSi4pxJsnLitZYdJX0sv8gCpOSEQAIJderxd_VCiEP368apfwCQ",
-      "url": "https://play.google.com/store/apps/details?id=com.superpixel.scrap&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
