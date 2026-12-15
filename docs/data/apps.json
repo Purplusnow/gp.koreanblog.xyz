@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:41:01.003Z",
+  "updatedAt": "2026-12-15T04:55:54.681Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2024,9 +2024,199 @@
     "com.ndemiccreations.afterinc",
     "com.superrabbitgames.globalminicrafts",
     "com.CircleGames.TidyRoom",
-    "com.rotatelab.cubeblast"
+    "com.rotatelab.cubeblast",
+    "be.joon.nuts",
+    "com.infinityvector.assolutoracing",
+    "com.Deliciousgames.TidyPuzzle",
+    "com.TownSoft.LostWorld2",
+    "com.arumgames.spacesg",
+    "com.bigcool.survival.zombieshooter",
+    "com.chamelio.slime",
+    "com.cle.galaxydefense",
+    "com.cloudcade.shopheroesidle",
+    "com.com2usholdings.monwarrotl.android.google.global.normal",
+    "com.com2usholdings.rose.android.google.global.normal",
+    "com.crevasse.stickysnap",
+    "com.doghowl.SuperBattleGolf",
+    "com.hillfortgames.longgone",
+    "com.hykick.catark",
+    "com.hykick.missilecat",
+    "com.joltrix.kalliu.asmr.slime.diy.squish.paint.color",
+    "com.krlqs.google",
+    "com.daerigame.reaperclassic"
   ],
   "items": [
+    {
+      "appId": "be.joon.nuts",
+      "title": "NUTS – 다람쥐 감시",
+      "developer": "Noodlecake",
+      "icon": "https://play-lh.googleusercontent.com/W-AgE9-Wif7MZ26ykYL5ngWmrnko_cdWqYM43_9MzLRNpiDizJE0ei30EScouwSk7rgsiROL3pmiPD-Qs1fPhRw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=be.joon.nuts&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.infinityvector.assolutoracing",
+      "title": "Assoluto Racing",
+      "developer": "Infinity Vector LLC",
+      "icon": "https://play-lh.googleusercontent.com/88DHEMJZR_PVZip5uIh7EMuMXANnd0gAveK_LssOSwnsJDix1PxJI0_gLIc_gwlukP1AvoqXs1253rz5S1v4zDg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.infinityvector.assolutoracing&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.Deliciousgames.TidyPuzzle",
+      "title": "쓱맞춰 : 사물 브레인 퍼즐",
+      "developer": "Delicious Games Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/svlhNkESCwrujit9lciCEIPzctTHhWQgfE0hLJQK4_3MrfJbBhhcYYgE7k3oon87GvfLz6Rub2VxpIontQJh=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.Deliciousgames.TidyPuzzle&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.TownSoft.LostWorld2",
+      "title": "방치형 RPG LostWorld2",
+      "developer": "TownSoftJP",
+      "icon": "https://play-lh.googleusercontent.com/rIu1JbxlbWhvdqv3nGqQads6R_zmNqaas1KEUYgPR8X55IhWhUR3ojy3qIiZdVBwidyY-8jkpMx-l5Z1WjKqZg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.TownSoft.LostWorld2&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.arumgames.spacesg",
+      "title": "스페이스 삼국지: 타워 디펜스",
+      "developer": "Arumgames",
+      "icon": "https://play-lh.googleusercontent.com/7RCWEOW7KkFbssSIKPFjPudqfP11zO-IS2O9iKLiluHo7qP2h0EzUV75HFUxt9pPht-03TBMmVY7a4aEFEwv=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.arumgames.spacesg&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.bigcool.survival.zombieshooter",
+      "title": "좀비 슈터: 오프라인 3D 로그라이크 액션",
+      "developer": "Bigcool Limited",
+      "icon": "https://play-lh.googleusercontent.com/ayejfhB12u7oL7i9R22UA565yVUwo29V06UB7LSjNfuypkr7twKw8_3AbL_P9f2eUf5MfrbfTbHVd12sHyA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.bigcool.survival.zombieshooter&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.chamelio.slime",
+      "title": "말랑용사 슬라임: 로그라이크 슬링샷",
+      "developer": "Chamelio Games",
+      "icon": "https://play-lh.googleusercontent.com/qcKuisKI2cRs4IcdfS9n7exfv122PzqsbgBmpQgwTI46FLX3YrKpwvR1BXE02W-EeBcJW4JhdqTFzDABLzXm=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.chamelio.slime&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.cle.galaxydefense",
+      "title": "갤럭시 디펜스",
+      "developer": "Clegames Inc",
+      "icon": "https://play-lh.googleusercontent.com/s46uVhUoKVNPWCrNKcnn-h0dmi2P4vHZewSiY_VYPpvYhU2RcgEuXcDLPINDgvTw0ucsD-KC7LaPCpcCHK4lGXM=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.cle.galaxydefense&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.cloudcade.shopheroesidle",
+      "title": "샵 히어로즈: 아이들 슬롯",
+      "developer": "Cloudcade Holdings, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZvJyaf2PUzjjkRsYpQ_wsv0QdsIgoCKtqKmbgDo49wo3o_Q3DYwHDd3TRYwhQSYGTy_TfEKciZZdLbQW5smnqhCyHu_gZE=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.cloudcade.shopheroesidle&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.com2usholdings.monwarrotl.android.google.global.normal",
+      "title": "몬스터워로드: Return of the Legend",
+      "developer": "Com2uS Holdings",
+      "icon": "https://play-lh.googleusercontent.com/p1kzJHA1s_pWPpI4skqfzb7Km1SrThhiKh5oVsvIMkOxM13myglfb-aLlwu4xpikmVoCN3mRy4xFKG-2VZOF9tM=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.com2usholdings.monwarrotl.android.google.global.normal&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.com2usholdings.rose.android.google.global.normal",
+      "title": "아스발드: 잔영",
+      "developer": "Com2uS Holdings",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYd8jg4FMM79TN3HPzjtCTSh2xCFzPAxfXA0EdxoZDwN4OubL2TFIgwBqS7mzIrp8qL_W2rlvjOCOT-pQq53iVtC7sD7c0=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.crevasse.stickysnap",
+      "title": "Sticky Snap!",
+      "developer": "Tepes Ovidiu",
+      "icon": "https://play-lh.googleusercontent.com/WBSdOL1NmGZxHmaATqDBg_4FUjS2V79MlX59FNK4zWYgwfTNNZtfa1lm-gpm25KoODGc8oTDsb9oSwUTtwVrPw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.crevasse.stickysnap&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.doghowl.SuperBattleGolf",
+      "title": "Super Battle Golf",
+      "developer": "Doghowl Games Ltd",
+      "icon": "https://play-lh.googleusercontent.com/mC1mDlFTESL0u6jttpQiRp2vrpoTQt7XPJ4jz5QrOTIoyXu1G4C06ZlijmetkypZP_-NE20XN8Sp4d4qYPesRw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.doghowl.SuperBattleGolf&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.hillfortgames.longgone",
+      "title": "Long Gone",
+      "developer": "Hillfort Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZeN6R9NMRdPXwClc6eksBIg1y8XUMri07CuSbh_6Lc-GPSkCh8WEFWrl5UkVbCVCcrbncp-npzqXx8mWA7WzX1EA1iez8=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hillfortgames.longgone&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.hykick.catark",
+      "title": "캣아크",
+      "developer": "HYKICK",
+      "icon": "https://play-lh.googleusercontent.com/xhtafK4cL4fgYpEl7nEGZkjFYT7OFRysMuvBbQV0_8l1cVcZTtWWR39uLQW0OEbyWlh_jM6QeDsGdxr9VvEbXw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.hykick.missilecat",
+      "title": "미사일쏜다냥",
+      "developer": "CATBROS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYDxDgFpdtepOoDAFjhXItP2FW2L5Lz8EKdwBav_ii97GYqCWcYrftpY1g7NDiXgiTVXKomhkpSgu1sRRTjLtbpozI_kkE=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hykick.missilecat&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.joltrix.kalliu.asmr.slime.diy.squish.paint.color",
+      "title": "ASMR 슬라임: 색칠하기 & DIY",
+      "developer": "Joltrix",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphandX8CsIiTVCXovf55R9WlH1F_82UDYLRx_X6eVe3wcSfMBVmCWaxnhdyLlmDKP6kPqzql4Er53J8OBy6H0Lmt-M-ixKg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.joltrix.kalliu.asmr.slime.diy.squish.paint.color&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.krlqs.google",
+      "title": "드래곤W: 금기의 마법",
+      "developer": "Efun Company",
+      "icon": "https://play-lh.googleusercontent.com/lYKkIc1EpRAzJ7uvZyNS0BXgavMPoo8OTDy_nn1ndOHexmiy3dTLydSzxaz5zP6QQc611TvIkf0tvPWYijFiiIc=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.krlqs.google&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
+    {
+      "appId": "com.daerigame.reaperclassic",
+      "title": "사신키우기 클래식",
+      "developer": "DAERI SOFT Inc",
+      "icon": "https://play-lh.googleusercontent.com/ROCXXbgtRJ2wVtyjXmRMFhexM601ICSEVQ9GbtcD6ak-cQrRXXgjmBp7J6Xte-QiBqOGnd-FLbmigSa2loXg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.daerigame.reaperclassic&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-15",
+      "isGame": true
+    },
     {
       "appId": "com.rotatelab.cubeblast",
       "title": "Cube Land Puzzle Game",
@@ -5031,177 +5221,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.mobirix.extfzombie",
-      "title": "좀비 배틀 : FPS Idle",
-      "developer": "mobirix",
-      "icon": "https://play-lh.googleusercontent.com/H2CdGnNvlLBEvVFo8n1pBzB4tEFkgMM-yS7ixsS-M0ssKKBpn6B7ODCQZdU5HJIDjHZ9QgmoATSNbb69SXtTuw",
-      "url": "https://play.google.com/store/apps/details?id=com.mobirix.extfzombie&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.neptune.windtrace",
-      "title": "바람의흔적",
-      "developer": "Neptune Corp.",
-      "icon": "https://play-lh.googleusercontent.com/wCa7Z3WCanH_UTA2T_HAZscW6givoDnJvSSF2Z15LQ6qvRb9uxhMosh8-CiQtOfKG_YMLxGNtkd9iDzgNDehdg",
-      "url": "https://play.google.com/store/apps/details?id=com.neptune.windtrace&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.yyjlkr.az",
-      "title": "에버나이트: 리버스",
-      "developer": "Hong Kong Longsin Co., Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/XJBbIgPZfySq7txP8LzUVESgiieGgnRElQYwp89y3YyVuji7AWOpoG-oGARUYIyhAZILmS98BrrhBp-Wxo_n",
-      "url": "https://play.google.com/store/apps/details?id=com.yyjlkr.az&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.superbox.aos.traindefense",
-      "title": "기차 디펜스",
-      "developer": "SUPERBOX Inc",
-      "icon": "https://play-lh.googleusercontent.com/BXVAbBib3aU-AhxCDxyTeEPMfqEn8JFhFRGy0n6O8Ff4IR6Bn1Wxmix7biGvacPBJKJMZUvxg2dbJvoTGW1KjQM",
-      "url": "https://play.google.com/store/apps/details?id=com.superbox.aos.traindefense&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.mobirix.bussort",
-      "title": "Bus Sort: Traffic Jam",
-      "developer": "mobirix",
-      "icon": "https://play-lh.googleusercontent.com/VccOlruOCpOIQdhs7FPxqyMJsuXg9AtRkNVOtKPJSRAp92hQ501ivNL4fTX3nDDO8aAyXBZhv8dvGbRIEdwp3A",
-      "url": "https://play.google.com/store/apps/details?id=com.mobirix.bussort&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.spcomes.jeweltemple",
-      "title": "쥬얼 템플 (Jewel Temple)",
-      "developer": "Springcomes",
-      "icon": "https://play-lh.googleusercontent.com/LZOPWYWcKXynrFfxzmczLEsCDLBdT8ZoL1sJNmNxow2sEwu8JWDQt_A99ODJGGJuvRLy3r6hEmwsbGygbf_nALY",
-      "url": "https://play.google.com/store/apps/details?id=com.spcomes.jeweltemple&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.mintrocket.drmobile",
-      "title": "데이브 더 다이버",
-      "developer": "MINTROCKET",
-      "icon": "https://play-lh.googleusercontent.com/KanZqUC8rxGocom2xIuFVO0kKp7JUTktlYc_878Yg3G2Hv94DgZYoT-gfO5dsri7MxYJ5WCX2JrS4pOHqLMsCA",
-      "url": "https://play.google.com/store/apps/details?id=com.mintrocket.drmobile&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.mrtgd2kr.google",
-      "title": "후더덕 서바이벌-777뽑기 증정",
-      "developer": "Joy Nice Games",
-      "icon": "https://play-lh.googleusercontent.com/rDbVN_XC0pxpQMgTMRD9n7et-PpV5PFfF-jS86jBpkKkiSx2kPrvN65t_XlY5V4sHQvbL1RxT05eMJIXksDXoA",
-      "url": "https://play.google.com/store/apps/details?id=com.mrtgd2kr.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "kr.co.sonew.rm",
-      "title": "아이러브레스토랑 : 고양이와 매장 경영",
-      "developer": "sonew",
-      "icon": "https://play-lh.googleusercontent.com/5QmlOW1-pec-qBEVkuGE2HfaOfsRtz6XEt5lP4Yv7_nQmq9s8cZ6b49HPJcxxnN1-y6pEQIlxQo7NqVfKY9T",
-      "url": "https://play.google.com/store/apps/details?id=kr.co.sonew.rm&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.niceplaygames.PotionCraft",
-      "title": "Potion Craft",
-      "developer": "tinyBuild",
-      "icon": "https://play-lh.googleusercontent.com/s1kWmAtLnSUxBvl4EOAJzlPJwwyHVbRavDRVfW4rgx7wCsQOqLJQ4R81E62iwIT8TENa0xWig2iunY9YOicgIg",
-      "url": "https://play.google.com/store/apps/details?id=com.niceplaygames.PotionCraft&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.neptune.dawnsedge",
-      "title": "검신제로",
-      "developer": "Neptune Corp.",
-      "icon": "https://play-lh.googleusercontent.com/pVx2omfarTkIbl5hh2OS2vso3iiI79ncAMqgNaaZxMYo1pyTZw21EJW6xycVh3c65-TmQPsqv7t9vNPFLNC0uck",
-      "url": "https://play.google.com/store/apps/details?id=com.neptune.dawnsedge&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.twh003.stickman.rpg.idle.game",
-      "title": "Age of Stickman: Evolution",
-      "developer": "Velocita Z",
-      "icon": "https://play-lh.googleusercontent.com/V4ISxtGmF5T4QCd0IjkMVJMdDPwmhlsysn9F3CtXyOeQWRLgR04O3fIi7cOyQdkieDvsvZGIihBoyCu177GH2Q",
-      "url": "https://play.google.com/store/apps/details?id=com.twh003.stickman.rpg.idle.game&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.mecha.warrior.idle.tower.defense.games.td.strategy.robot.mech.space.sci.fi.base.alien",
-      "title": "Mecha Warrior: Robot Idle TD",
-      "developer": "Gem Jam",
-      "icon": "https://play-lh.googleusercontent.com/cFVHegfbObe1wmNXWvrh7tMbO9BqSoq6lJkglsMlCZbI2h6-8RW9xe436io2YDORKB7yDfD7PWE3V5ree4vNdjI",
-      "url": "https://play.google.com/store/apps/details?id=com.mecha.warrior.idle.tower.defense.games.td.strategy.robot.mech.space.sci.fi.base.alien&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.snowgames.newtroboxing",
-      "title": "뉴트로 복싱",
-      "developer": "Snow_Games",
-      "icon": "https://play-lh.googleusercontent.com/aoehaGPuq6g2O4NlAhCArgBh1Rptc3BzxVIv8Ywh4OitLLeOCGUO6HPI2haJz-0lw5518O7gyyQZeuIabQGoQTg",
-      "url": "https://play.google.com/store/apps/details?id=com.snowgames.newtroboxing&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.rabbit.zf",
-      "title": "좀비파이어 : 오두막 생존",
-      "developer": "Clegames Inc",
-      "icon": "https://play-lh.googleusercontent.com/WfxH3gaxaYV_mvffUJ5pw2K-yHzYWMeEwbVxq-VLGhRqBleS0Nyo3f4FHfmU0oaOEV0aRnOzMmGoSeUX0ls2hg",
-      "url": "https://play.google.com/store/apps/details?id=com.rabbit.zf&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "jp.boi.mementomori.android",
-      "title": "메멘토 모리: MementoMori",
-      "developer": "Bank of Innovation, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/HG9W8SRyTeeLPFrrS17a06d5ANgakJbHomr73o3l6I23YAiIFL399Y1_Q-2FDBO_zxqETTkphFhE-uTeuD2nH6w",
-      "url": "https://play.google.com/store/apps/details?id=jp.boi.mementomori.android&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.libii.march",
-      "title": "SuitU: 패션 아바타 드레스업",
-      "developer": "Libii HK Limited",
-      "icon": "https://play-lh.googleusercontent.com/bN7s_AScGHMtQvNorxvW8vzgRA6FifwN_U0E07rFSaVmwXZ1O8L7dRQqkPRDBhxiaUA4kxFdVG4N6Rhp-Vbxmgg",
-      "url": "https://play.google.com/store/apps/details?id=com.libii.march&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.cookapps.bm.fortresssaga",
-      "title": "포트리스 사가: 이세계 방치형 RPG 게임",
-      "developer": "CookApps",
-      "icon": "https://play-lh.googleusercontent.com/4bcvrNBMFob_5Qr4pRMmnnma1o3K5KfnwP8KPvt0OSCsBfLMb91kGQI1dgbHy-dhGHmXifSvUNUJdYVYQN72kw",
-      "url": "https://play.google.com/store/apps/details?id=com.cookapps.bm.fortresssaga&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
-      "isGame": true
-    },
-    {
-      "appId": "com.combo.yarnflow",
-      "title": "Yarn Loop",
-      "developer": "Combo Game",
-      "icon": "https://play-lh.googleusercontent.com/DliylMEnevS_giunP2OosFM0RxOwTCl6DLN1krnWvhCt5T90OMWeAzMtntoTK1TqOkA7vd8Xnw_mtbUlBmfDSEA",
-      "url": "https://play.google.com/store/apps/details?id=com.combo.yarnflow&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
