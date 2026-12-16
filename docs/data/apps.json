@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:55:54.681Z",
+  "updatedAt": "2026-12-16T01:00:42.878Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2043,9 +2043,19 @@
     "com.hykick.missilecat",
     "com.joltrix.kalliu.asmr.slime.diy.squish.paint.color",
     "com.krlqs.google",
-    "com.daerigame.reaperclassic"
+    "com.daerigame.reaperclassic",
+    "com.mobibrain.hamstermall"
   ],
   "items": [
+    {
+      "appId": "com.mobibrain.hamstermall",
+      "title": "햄토피아 : 머지 드림 쇼핑몰",
+      "developer": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/uSBqWulKzSrW1ptD6E_xk--oUUp0D34wwrYy9MMK3bjEhrH5K1440JmD7gqdcQT5aHovUmYemSimMC9UB9K7Pg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.mobibrain.hamstermall&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-16",
+      "isGame": true
+    },
     {
       "appId": "be.joon.nuts",
       "title": "NUTS – 다람쥐 감시",
@@ -5221,15 +5231,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "screw.jam.handler",
-      "title": "Screw Jam: 나사와 볼트 퍼즐",
-      "developer": "Playful Bytes",
-      "icon": "https://play-lh.googleusercontent.com/82xYDE92pBr_ZuQETvw2v1RJU9LFcrTZHNhl6t9ZkKNQjnKoZRd_45SdVQ5O6Ci5mjLBgcZTFvZe2io7_xFUuw",
-      "url": "https://play.google.com/store/apps/details?id=screw.jam.handler&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
