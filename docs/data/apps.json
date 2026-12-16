@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:14:49.023Z",
+  "updatedAt": "2026-12-16T21:38:52.166Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2044,9 +2044,19 @@
     "com.joltrix.kalliu.asmr.slime.diy.squish.paint.color",
     "com.krlqs.google",
     "com.daerigame.reaperclassic",
-    "com.mobibrain.hamstermall"
+    "com.mobibrain.hamstermall",
+    "com.easybrain.ludo.board.games"
   ],
   "items": [
+    {
+      "appId": "com.easybrain.ludo.board.games",
+      "title": "Ludo Go! - 주사위 보드게임",
+      "developer": "Easybrain",
+      "icon": "https://play-lh.googleusercontent.com/jeI55qFK3IjtLyt6okMfh0fN2QoG8FzXGex6aavr3ccN-7R-4EsQ2tY7DRIkGDOFZDDb3duMmqWgqWSbxT03cKE=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.easybrain.ludo.board.games&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-17",
+      "isGame": true
+    },
     {
       "appId": "com.mobibrain.hamstermall",
       "title": "햄토피아 : 머지 드림 쇼핑몰",
@@ -5231,15 +5241,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "bus.games.car.out.traffic.parking.jam.escape.puzzle",
-      "title": "버스 매드니스: 주차 체증",
-      "developer": "Guru Puzzle Game",
-      "icon": "https://play-lh.googleusercontent.com/nbmVNGBwY2Det_2P1KviCSAOz3Pz3IYm5WubcRtMsoyvkJFnhtWCft4kx39UTeedjAN6HCK3TurC7Y_bnmO9ow",
-      "url": "https://play.google.com/store/apps/details?id=bus.games.car.out.traffic.parking.jam.escape.puzzle&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
