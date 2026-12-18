@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:23:56.168Z",
+  "updatedAt": "2026-12-18T08:01:04.288Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2046,7 +2046,9 @@
     "com.daerigame.reaperclassic",
     "com.mobibrain.hamstermall",
     "com.easybrain.ludo.board.games",
-    "dovi.darkhero.survival"
+    "dovi.darkhero.survival",
+    "sts.al",
+    "com.kongregate.mobile.adventurecapitalist.google"
   ],
   "items": [
     {
@@ -2055,6 +2057,24 @@
       "developer": "Dovi Games",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGXbomFCggrvdAB03zjmlMw7NvJHF7K5iBFJ8CfOFJaqNYfNKuSqsdYHkbmXv8fVmEX8QlrQ0kpUUocDGchIiwFY-TZeI=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=dovi.darkhero.survival&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-18",
+      "isGame": true
+    },
+    {
+      "appId": "sts.al",
+      "title": "Arcane Legends MMO-Action RPG",
+      "developer": "Spacetime Studios",
+      "icon": "https://play-lh.googleusercontent.com/E5NCWxMDyO0mDbKeoSvgdLLW7UgY1yDYcgiOCVU5wH8yFX-DJSx-js3EpGbiAp1oR04Fk-HhyDLbGuPkohHhSg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=sts.al&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-18",
+      "isGame": true
+    },
+    {
+      "appId": "com.kongregate.mobile.adventurecapitalist.google",
+      "title": "AdVenture Capitalist",
+      "developer": "Hyper Hippo",
+      "icon": "https://play-lh.googleusercontent.com/hrjeUJRqZkcl-AiEkJnDZ9hGgCVe200HXBvDXA_m04Ta1OaXAHrsvtwiDNrXcva-0iZpbCW4YHmj_iq2ZkitPA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.kongregate.mobile.adventurecapitalist.google&hl=ko&gl=KR",
       "discoveredDate": "2026-12-18",
       "isGame": true
     },
@@ -5224,24 +5244,6 @@
       "icon": "https://play-lh.googleusercontent.com/y1UjchUqYVS_BJB0MQq0gKjsnJ4ZBn9GsLBBINdzYPkSSVUrlmOLarsKlj29hyUu3RxSunpB0DaqSDvIt7pddw=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.game.xzjh2.global&hl=ko&gl=KR",
       "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.camelgames.aoz",
-      "title": "에이지 오브 제트: 타워 디펜스",
-      "developer": "CamelStudio",
-      "icon": "https://play-lh.googleusercontent.com/O-HDAroicpbeUZ_wUlRF8wAEMvHPDXo11CHRjhkZ1s8EcVs_Wd5ODJCaKnLU_dB3V9uGRv7foKFKv4SPorwMoA",
-      "url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.unicogames.jamgame",
-      "title": "트리플 히든 매치",
-      "developer": "Unico Games Studio",
-      "icon": "https://play-lh.googleusercontent.com/m3f1fm3Oq5EqinerfgYjpKIzW6kMkNWIY3wJVQIC1OG6r74-pag6pp8NVOIWXL3c_tTAOhQD_bZ0VwU4tfrr7w",
-      "url": "https://play.google.com/store/apps/details?id=com.unicogames.jamgame&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-20",
       "isGame": true
     },
     {
