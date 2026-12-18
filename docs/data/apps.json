@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:40:36.211Z",
+  "updatedAt": "2026-12-18T23:34:01.044Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2048,9 +2048,69 @@
     "com.easybrain.ludo.board.games",
     "dovi.darkhero.survival",
     "sts.al",
-    "com.kongregate.mobile.adventurecapitalist.google"
+    "com.kongregate.mobile.adventurecapitalist.google",
+    "com.SixtyFiveProductions.ShootTheBox",
+    "com.volcanoforce.lost.global",
+    "com.FreeDust.UnderDark",
+    "com.flaregames.nonstop.action.rpg",
+    "games.wellplayed.apocalypse.android",
+    "com.wb.goog.injustice.brawler2017"
   ],
   "items": [
+    {
+      "appId": "com.SixtyFiveProductions.ShootTheBox",
+      "title": "Shoot the Box: 건슈팅 게임",
+      "developer": "Bruh Games Ltd",
+      "icon": "https://play-lh.googleusercontent.com/IwGOrGeRv2cVGlK-wfIZrmg4YFUDIi8nPojiYq18PH9T1UgoeKG7_Bu2oJxl_CkuvdplYpDbEKMzWTQ1peKhxQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.SixtyFiveProductions.ShootTheBox&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
+    {
+      "appId": "com.volcanoforce.lost.global",
+      "title": "로스트 인 블루",
+      "developer": "Volcano Force",
+      "icon": "https://play-lh.googleusercontent.com/bo7Lj80jINY_JlDwfhq8ZPZp4BUMk54m_RxGEPA1tgtVoRJWNkziF1iF78aDDRDl7urlY9T3pxbZXnz1p7AOvA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.volcanoforce.lost.global&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
+    {
+      "appId": "com.FreeDust.UnderDark",
+      "title": "언더다크:디펜스",
+      "developer": "LiberalDust",
+      "icon": "https://play-lh.googleusercontent.com/WFlpcgBbGDbHNoRlDcQk2FwBAlUareiaGSEmtI0Y0v10hw7aIhitym82rR4dTNU7vqVIsiQaitCd7lXUafwo9A=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.FreeDust.UnderDark&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
+    {
+      "appId": "com.flaregames.nonstop.action.rpg",
+      "title": "논스톱나이트2 - Action RPG",
+      "developer": "Flaregames",
+      "icon": "https://play-lh.googleusercontent.com/DQnghJ3m8JKd0IE0FUECvHT_oeMPhHUUIg5O5HAAV5QftM3dP9D9cw8FTz54ITDCRijSpOGSd_M2bXhfVjVflbk=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.flaregames.nonstop.action.rpg&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
+    {
+      "appId": "games.wellplayed.apocalypse.android",
+      "title": "Warhammer Combat Cards - 40K",
+      "developer": "Flaregames",
+      "icon": "https://play-lh.googleusercontent.com/vZBQTKClZkjb7LxKICe6b01uwd2vgHjXSMfqZoWCvFSP-K20uP8MfhxkqgRFBwBJWyltvAy9I3ILXjgSezSpCfI=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=games.wellplayed.apocalypse.android&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
+    {
+      "appId": "com.wb.goog.injustice.brawler2017",
+      "title": "Injustice 모바일",
+      "developer": "Warner Bros. International Enterprises",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbq-pg98CpB1bOVIxh24p-M-psTKWutYFWXouDTHeaj8RHgqC8qSuHyP9Pl7ReonzzdD_3z6AE31CjHuCPUqjbBaeVDa4A=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.wb.goog.injustice.brawler2017&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-19",
+      "isGame": true
+    },
     {
       "appId": "dovi.darkhero.survival",
       "title": "다크 헌터 - 헌터 히어로 RPG",
@@ -5067,51 +5127,6 @@
       "isGame": true
     },
     {
-      "appId": "com.smilegate.eclipse.stove.google",
-      "title": "이클립스: 더 어웨이크닝",
-      "developer": "Smilegate, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/JhepoyYDmabwj5ffSFC3cyfAdllyeIdHzSW5a3i_nlzsahXojL7S57JR1_RlYYkRh02OXzZM6K1s9KWnd-1Mpw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.smilegate.eclipse.stove.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.funovus.alternatekeep",
-      "title": "Grim Arcade: Treasure Raid",
-      "developer": "Funovus",
-      "icon": "https://play-lh.googleusercontent.com/t-Q-ImplsZoko2ZZ5PwzER66Fjwp6S96P83ue4EKYdF2PfF0cNzTOIG_qUh5oY7jHvTPB9fP9-jcfk6lJWVw0w=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.funovus.alternatekeep&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.gamehouse.lilys.diary.sticker.color.by.number.puzzle.game",
-      "title": "Lily's Diary",
-      "developer": "GameHouse LLC",
-      "icon": "https://play-lh.googleusercontent.com/dn0hdjldz7XoulsBkWOvlV8UXdethvG2kiBaiGdbMnm3G2KtzWxCl3U6z03VED99MaX8aO748Pn_7nTSsnE6Mg=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.gamehouse.lilys.diary.sticker.color.by.number.puzzle.game&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.goodville.goodgame",
-      "title": "Goodville 농장 게임 모험",
-      "developer": "Goodville AG",
-      "icon": "https://play-lh.googleusercontent.com/8_gf2BdKST_dyDjhoBcOuZ5z9VxeQrllp5aZ3Kvzyn0KWTEd0UxNIoj6mZ0B31KaLrsbmg1fM24g-W46bkMsJFw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.goodville.goodgame&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.ironhidegames.android.kingdomrush6.genesis",
-      "title": "Kingdom Rush 6: Genesis TD",
-      "developer": "Ironhide Games",
-      "icon": "https://play-lh.googleusercontent.com/OEcpMNaiFRCca12qpIQWR8jGJCxPrRQsly00833YrzDh65hpTzVe2c1lBwReZku2j6ApAvWRC9Zz19X92Q8Dqg=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrush6.genesis&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
       "appId": "com.rhaon.ghostwar",
       "title": "고스트워 : 캐주얼 배틀 아레나",
       "developer": "RHAON",
@@ -5244,15 +5259,6 @@
       "icon": "https://play-lh.googleusercontent.com/y1UjchUqYVS_BJB0MQq0gKjsnJ4ZBn9GsLBBINdzYPkSSVUrlmOLarsKlj29hyUu3RxSunpB0DaqSDvIt7pddw=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.game.xzjh2.global&hl=ko&gl=KR",
       "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.hungrystudio.mahjong",
-      "title": "Double Tile!",
-      "developer": "HungryStudio",
-      "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
-      "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-20",
       "isGame": true
     },
     {
