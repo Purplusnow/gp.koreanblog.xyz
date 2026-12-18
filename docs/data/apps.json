@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:06:37.792Z",
+  "updatedAt": "2026-12-18T01:23:56.168Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2045,9 +2045,19 @@
     "com.krlqs.google",
     "com.daerigame.reaperclassic",
     "com.mobibrain.hamstermall",
-    "com.easybrain.ludo.board.games"
+    "com.easybrain.ludo.board.games",
+    "dovi.darkhero.survival"
   ],
   "items": [
+    {
+      "appId": "dovi.darkhero.survival",
+      "title": "다크 헌터 - 헌터 히어로 RPG",
+      "developer": "Dovi Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYGXbomFCggrvdAB03zjmlMw7NvJHF7K5iBFJ8CfOFJaqNYfNKuSqsdYHkbmXv8fVmEX8QlrQ0kpUUocDGchIiwFY-TZeI=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=dovi.darkhero.survival&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-18",
+      "isGame": true
+    },
     {
       "appId": "com.easybrain.ludo.board.games",
       "title": "Ludo Go! - 주사위 보드게임",
@@ -5241,15 +5251,6 @@
       "icon": "https://play-lh.googleusercontent.com/9Xe4BoMuPetboySk7ciCKp-WqzWFycwVJJ-byy3F_YYYzA_zKsvL-ah79bpx2N3_Wz7K8Y1BCiFmYbuIoZfuew",
       "url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=ko&gl=KR",
       "discoveredDate": "2026-08-20",
-      "isGame": true
-    },
-    {
-      "appId": "com.nexus.frostkingdom",
-      "title": "프로스트킹덤: 머지 생존전략 SLG",
-      "developer": "NEXUS",
-      "icon": "https://play-lh.googleusercontent.com/Nl2Q5rxBu0jVKk1ApMGsai-hGg0iaC7R-GupFEj-N9hQcSI9YbFTKnxzJ57AOVF3sOzlbgULGvieA_j_nC05nA",
-      "url": "https://play.google.com/store/apps/details?id=com.nexus.frostkingdom&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-19",
       "isGame": true
     },
     {
