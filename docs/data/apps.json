@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:38:22.903Z",
+  "updatedAt": "2026-12-19T15:48:55.127Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2054,9 +2054,19 @@
     "com.FreeDust.UnderDark",
     "com.flaregames.nonstop.action.rpg",
     "games.wellplayed.apocalypse.android",
-    "com.wb.goog.injustice.brawler2017"
+    "com.wb.goog.injustice.brawler2017",
+    "com.zynga.gotm"
   ],
   "items": [
+    {
+      "appId": "com.zynga.gotm",
+      "title": "Game of Thrones: 매치 레전드 RPG",
+      "developer": "Zynga",
+      "icon": "https://play-lh.googleusercontent.com/Kbx__T-i2CiulhOjs1C5L5UngOEr1hNcuQhf7Jh1z42b_6l-IU_bMCz0HjOlOvPlO1tErLeh6UoFDAxilAs=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.zynga.gotm&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-20",
+      "isGame": true
+    },
     {
       "appId": "com.SixtyFiveProductions.ShootTheBox",
       "title": "Shoot the Box: 건슈팅 게임",
@@ -5124,15 +5134,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.rhaon.ghostwar",
-      "title": "고스트워 : 캐주얼 배틀 아레나",
-      "developer": "RHAON",
-      "icon": "https://play-lh.googleusercontent.com/cs-yGocLMyp05nPhXizegFh6E22PPjoELi3HiIwSOMvcjlKuLwU4ysopZrxJY-_w4NmgkNwtJT3smcMa-fW4liA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.rhaon.ghostwar&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
