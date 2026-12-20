@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:15:01.116Z",
+  "updatedAt": "2026-12-20T23:21:43.999Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2056,9 +2056,19 @@
     "games.wellplayed.apocalypse.android",
     "com.wb.goog.injustice.brawler2017",
     "com.zynga.gotm",
-    "com.rioo.runnersubway"
+    "com.rioo.runnersubway",
+    "com.mythical.fifa"
   ],
   "items": [
+    {
+      "appId": "com.mythical.fifa",
+      "title": "FIFA Rivals - 축구 게임",
+      "developer": "Mythical Games",
+      "icon": "https://play-lh.googleusercontent.com/P_Tn6vikQypsCMPHtUt3Aogj8XornUQYSJBlrZvnDQnojD0wU8YPBCVg_s6SqDjgzKKzwrteWTMNZPOxRsAFwA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.mythical.fifa&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-21",
+      "isGame": true
+    },
     {
       "appId": "com.zynga.gotm",
       "title": "Game of Thrones: 매치 레전드 RPG",
@@ -5144,15 +5154,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.cooyostudio.marble.blast",
-      "title": "대리석을 탐험",
-      "developer": "coolstudios",
-      "icon": "https://play-lh.googleusercontent.com/kzPf_NwiyDjTRwZVVvbwjAV79heQkVNBzF5g6UzuTeNSJCoOB_OyVXY9tu3zaPqIhEVH-aeuL-Y5TL7Pmkn5Sw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.cooyostudio.marble.blast&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
