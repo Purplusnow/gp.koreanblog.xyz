@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:55:29.586Z",
+  "updatedAt": "2026-12-20T14:21:14.594Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2055,7 +2055,8 @@
     "com.flaregames.nonstop.action.rpg",
     "games.wellplayed.apocalypse.android",
     "com.wb.goog.injustice.brawler2017",
-    "com.zynga.gotm"
+    "com.zynga.gotm",
+    "com.rioo.runnersubway"
   ],
   "items": [
     {
@@ -2064,6 +2065,15 @@
       "developer": "Zynga",
       "icon": "https://play-lh.googleusercontent.com/Kbx__T-i2CiulhOjs1C5L5UngOEr1hNcuQhf7Jh1z42b_6l-IU_bMCz0HjOlOvPlO1tErLeh6UoFDAxilAs=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.zynga.gotm&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-20",
+      "isGame": true
+    },
+    {
+      "appId": "com.rioo.runnersubway",
+      "title": "Subway Princess Runner",
+      "developer": "Ivy",
+      "icon": "https://play-lh.googleusercontent.com/uGtFh8FUHkMYhzDqf3i_KoAF4GOSixKmEiK0OAICddnDyLI8dRcsfdBrCNT6K3UdrqxCOmy9nxIVgCFZLCaU=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.rioo.runnersubway&hl=ko&gl=KR",
       "discoveredDate": "2026-12-20",
       "isGame": true
     },
@@ -5134,15 +5144,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.supercell.squad",
-      "title": "스쿼드 버스터즈",
-      "developer": "Supercell",
-      "icon": "https://play-lh.googleusercontent.com/oyIthD3LpJAnVfd77tCUOxZk1wzdxx6hT858ZN_AN1HYwjF1IjzJNiwUFR0g1AhdPuDfSj9bpkavE7ZlvC5fnw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.supercell.squad&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
