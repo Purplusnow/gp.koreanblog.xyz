@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:21:43.999Z",
+  "updatedAt": "2026-12-21T05:17:20.879Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2057,7 +2057,9 @@
     "com.wb.goog.injustice.brawler2017",
     "com.zynga.gotm",
     "com.rioo.runnersubway",
-    "com.mythical.fifa"
+    "com.mythical.fifa",
+    "com.diandian.gog",
+    "com.runawayplay.starlight"
   ],
   "items": [
     {
@@ -2066,6 +2068,24 @@
       "developer": "Mythical Games",
       "icon": "https://play-lh.googleusercontent.com/P_Tn6vikQypsCMPHtUt3Aogj8XornUQYSJBlrZvnDQnojD0wU8YPBCVg_s6SqDjgzKKzwrteWTMNZPOxRsAFwA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.mythical.fifa&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-21",
+      "isGame": true
+    },
+    {
+      "appId": "com.diandian.gog",
+      "title": "Guns of Glory: 잃어버린 대륙",
+      "developer": "FunPlus International AG",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphagNiabPpbWnhKqx-ttkaR4QhzEmveAKeTGeTmBLPy8F_QsMfGOZS1J1v4wb3_o_BuiiDD3eRmt78Arn4cRc2Rnne63394=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.diandian.gog&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-21",
+      "isGame": true
+    },
+    {
+      "appId": "com.runawayplay.starlight",
+      "title": "플러터:스타라이트",
+      "developer": "Runaway Play",
+      "icon": "https://play-lh.googleusercontent.com/yzDPhTO-x8kZjZy3LmvlliQjI4tdP5QFWx850kwcqxXHus4AhxGshYAOuFlK59sVIhG5yr1SKmPY7ExBFSTF=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.runawayplay.starlight&hl=ko&gl=KR",
       "discoveredDate": "2026-12-21",
       "isGame": true
     },
@@ -5154,24 +5174,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "net.wargaming.wot.blitz",
-      "title": "World of Tanks Blitz™",
-      "developer": "Wargaming Group",
-      "icon": "https://play-lh.googleusercontent.com/9sInKEDpfr7PP1igQkNqtE1u1DShC6C22fCDqQFMcJ2eZh9Sjm5H_PQ8tyiaX5UzClwG7EjbOwzJCYKR5Iimyg0=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=net.wargaming.wot.blitz&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.impossibleapps.walkinghero",
-      "title": "Walking Hero – 방치 배틀 RPG",
-      "developer": "Impossible Apps",
-      "icon": "https://play-lh.googleusercontent.com/r5XQ2ijPaw1UrOAjkbN_D3MTuFkhayuJXhB5xLziDdyrWBbNKQo4YWNtQACiUKp3ZgmwZjqQy3w8I-1NXGz3OQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.impossibleapps.walkinghero&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
