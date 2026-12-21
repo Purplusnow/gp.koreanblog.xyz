@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:17:20.879Z",
+  "updatedAt": "2026-12-21T14:55:17.336Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2059,7 +2059,8 @@
     "com.rioo.runnersubway",
     "com.mythical.fifa",
     "com.diandian.gog",
-    "com.runawayplay.starlight"
+    "com.runawayplay.starlight",
+    "com.toppluva.grandmountain"
   ],
   "items": [
     {
@@ -2086,6 +2087,15 @@
       "developer": "Runaway Play",
       "icon": "https://play-lh.googleusercontent.com/yzDPhTO-x8kZjZy3LmvlliQjI4tdP5QFWx850kwcqxXHus4AhxGshYAOuFlK59sVIhG5yr1SKmPY7ExBFSTF=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.runawayplay.starlight&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-21",
+      "isGame": true
+    },
+    {
+      "appId": "com.toppluva.grandmountain",
+      "title": "그랜드 마운틴 어드벤처",
+      "developer": "Toppluva AB",
+      "icon": "https://play-lh.googleusercontent.com/CvOSXr3Z0Q51wbz61Fkr-xgfxHhqXuiqD5S6WMZduz0QzKzCM57DJBKgoTOZD7PYw08sXK8H4kAbAOuY6LBxBQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.toppluva.grandmountain&hl=ko&gl=KR",
       "discoveredDate": "2026-12-21",
       "isGame": true
     },
@@ -5174,15 +5184,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.disruptorbeam.StarTrekTimelines",
-      "title": "Star Trek™ Timelines",
-      "developer": "Tilting Point",
-      "icon": "https://play-lh.googleusercontent.com/K9Wm6qv1aSIFJFsmZTlZu5iE2_QNjvMHjSJZb9JyGKumlI59cgnJ-MHssixfmSW3POf2Cz9L3cRBJ7Bi4AEEyXM=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.disruptorbeam.StarTrekTimelines&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
