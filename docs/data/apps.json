@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:30:08.115Z",
+  "updatedAt": "2026-12-22T03:49:38.335Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2060,9 +2060,39 @@
     "com.mythical.fifa",
     "com.diandian.gog",
     "com.runawayplay.starlight",
-    "com.toppluva.grandmountain"
+    "com.toppluva.grandmountain",
+    "com.aicunning.game",
+    "com.rawhand.pixelslash",
+    "com.starform.metalstorm"
   ],
   "items": [
+    {
+      "appId": "com.aicunning.game",
+      "title": "AI커닝을 잡아라!",
+      "developer": "MEGAMOON",
+      "icon": "https://play-lh.googleusercontent.com/RtXH4AdJtQUXxc99amAyLVCiapx0H61EGnPQR-rVKeH03oCLuZaCYqeihxlNa5AUvsIdOk4H4EY0tJ8QPATTkg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.aicunning.game&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-22",
+      "isGame": true
+    },
+    {
+      "appId": "com.rawhand.pixelslash",
+      "title": "픽셀슬래쉬 : 끝없는 모험",
+      "developer": "METAPLUG Inc.",
+      "icon": "https://play-lh.googleusercontent.com/gAiqrbZ6RlXcg0eh9BiCmJERYDet72QG2GN69x_M2qd58DiiAkpgaBfGmqGoF_V6-I3UkVN_IBZT70wKc5mG8g=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.rawhand.pixelslash&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-22",
+      "isGame": true
+    },
+    {
+      "appId": "com.starform.metalstorm",
+      "title": "Metalstorm: 전투기 전쟁 게임",
+      "developer": "Starform, Inc",
+      "icon": "https://play-lh.googleusercontent.com/HPohvS8dkir5p775N9jZxUjoQAxtCBW6RRsW6qBynIegyvHwKbvZqwkM2fCxPVy6dHNcLCkGZL6z_ZilFdm_RQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.starform.metalstorm&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-22",
+      "isGame": true
+    },
     {
       "appId": "com.mythical.fifa",
       "title": "FIFA Rivals - 축구 게임",
@@ -5184,33 +5214,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.budgestudios.googleplay.MiraculousMIR",
-      "title": "Miraculous Ladybug Life",
-      "developer": "Budge Studios",
-      "icon": "https://play-lh.googleusercontent.com/8oMCMsi5DsWlMO0I37Pxwie8JNiTLfG6UxSR2FLGR7cRgjnKnf0KWzumdFIO-EuTYn9Ro_LhVgw3A_3HU2pldAE=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.budgestudios.googleplay.MiraculousMIR&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.goplaytoday.guildofheroes",
-      "title": "Guild of Heroes",
-      "developer": "BIT.GAMES",
-      "icon": "https://play-lh.googleusercontent.com/61oIO5F42YSzpASDoD0qKxFuJI2DOoaWRFustkDW29z15TUrJzw2C-lgwDchF09aQBKJmvmP8o1uUlLiNaUmAg=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.goplaytoday.guildofheroes&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.kakaogames.aaw",
-      "title": "아키에이지 워 (ArcheAge WAR)",
-      "developer": "Kakao Games Corp.",
-      "icon": "https://play-lh.googleusercontent.com/SQ2uUMPJ8hZwuJ5Yo0-Y9wG1b-yvCn0IQKDBf3gqcveW9RKOV-GaCSyHP0x7VqadLaflX0JuQK9wd2qbrO_hVQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.kakaogames.aaw&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
