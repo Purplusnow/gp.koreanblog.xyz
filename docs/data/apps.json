@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:20:53.643Z",
+  "updatedAt": "2026-12-23T07:04:39.948Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2063,9 +2063,29 @@
     "com.toppluva.grandmountain",
     "com.aicunning.game",
     "com.rawhand.pixelslash",
-    "com.starform.metalstorm"
+    "com.starform.metalstorm",
+    "com.mobirate.deadaheadgo",
+    "find.tidy.house.sort.puzzle.game"
   ],
   "items": [
+    {
+      "appId": "com.mobirate.deadaheadgo",
+      "title": "Dead Ahead: Roadside",
+      "developer": "Mobirate",
+      "icon": "https://play-lh.googleusercontent.com/e2zwquOT8KZYdswhlsBUZwHYBGk1Tjp6CnesLxRY-_VcrORHDs-BMG_rSHeUELyvhpgW2ouRlpKthaH3Rdaq=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.mobirate.deadaheadgo&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-23",
+      "isGame": true
+    },
+    {
+      "appId": "find.tidy.house.sort.puzzle.game",
+      "title": "Tidy House: 숨은그림찾기와 정리 퍼즐",
+      "developer": "Shycheese",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaRcwgJqN9GM_UYYMSjBHmYhxQVZWNI_p-oooVnEPCP3gnA8lv9UoZZjaxtu5K8E4PoHgYq5xFIvXV9VLRX0J9gTXYBCSY=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=find.tidy.house.sort.puzzle.game&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-23",
+      "isGame": true
+    },
     {
       "appId": "com.aicunning.game",
       "title": "AI커닝을 잡아라!",
@@ -5214,24 +5234,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.playgendary.bowmasters",
-      "title": "Bowmasters",
-      "developer": "Playgendary Limited",
-      "icon": "https://play-lh.googleusercontent.com/-PLdLKmyG86fVQqXiVpgF5PTm05jgEl-EyFTXKDBiKNeLGE5e7iVmsnRVtlLrvRjGzjpgOCGElhQoOJwde5YqA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.playgendary.bowmasters&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.starblaster.athree.epl.gp",
-      "title": "Star Blaster: Offline Premium",
-      "developer": "Enigma Publishing Limited",
-      "icon": "https://play-lh.googleusercontent.com/5JY2gvQztS2PONAF8oLGbmmCVrcUmr1Ki4qBP67QG54P-NiUlqkEEPOjLUEj5YuvkEjjAIYtbA0J5mug09ClqA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.starblaster.athree.epl.gp&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
