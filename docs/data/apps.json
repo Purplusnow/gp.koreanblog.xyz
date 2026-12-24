@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:41:49.232Z",
+  "updatedAt": "2026-12-24T16:21:30.416Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2068,9 +2068,19 @@
     "find.tidy.house.sort.puzzle.game",
     "com.hariwn.legendofcivilizations",
     "com.go7game.jewelclassic",
-    "com.igg.android.castleclasharb"
+    "com.igg.android.castleclasharb",
+    "com.igg.android.castleclashvn"
   ],
   "items": [
+    {
+      "appId": "com.igg.android.castleclashvn",
+      "title": "Castle Clash - Quyết Chiến",
+      "developer": "GAMFIV COMPANY LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/OI8B0_8PPNfUlkZQaYcWZadrgxxDZZvL7hm2ft3wOC3eP70h6nC5TR9fEyCg_WmYXDjFOniud9gfSwB7IsI5yA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.igg.android.castleclashvn&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
     {
       "appId": "com.hariwn.legendofcivilizations",
       "title": "포지 마스터 (Forge Master)",
@@ -5264,15 +5274,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.game.xzjh2.global",
-      "title": "수련의 강호 2-플레이 가능한 수양 소설!",
-      "developer": "FUN GAMES STUDIO",
-      "icon": "https://play-lh.googleusercontent.com/y1UjchUqYVS_BJB0MQq0gKjsnJ4ZBn9GsLBBINdzYPkSSVUrlmOLarsKlj29hyUu3RxSunpB0DaqSDvIt7pddw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.game.xzjh2.global&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
