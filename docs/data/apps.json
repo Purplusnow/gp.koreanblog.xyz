@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:21:30.416Z",
+  "updatedAt": "2026-12-24T21:56:30.143Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2069,7 +2069,9 @@
     "com.hariwn.legendofcivilizations",
     "com.go7game.jewelclassic",
     "com.igg.android.castleclasharb",
-    "com.igg.android.castleclashvn"
+    "com.igg.android.castleclashvn",
+    "com.fugo.wow",
+    "com.kiwigames.happycitizen.gp"
   ],
   "items": [
     {
@@ -2078,6 +2080,24 @@
       "developer": "GAMFIV COMPANY LIMITED",
       "icon": "https://play-lh.googleusercontent.com/OI8B0_8PPNfUlkZQaYcWZadrgxxDZZvL7hm2ft3wOC3eP70h6nC5TR9fEyCg_WmYXDjFOniud9gfSwB7IsI5yA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.igg.android.castleclashvn&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.fugo.wow",
+      "title": "Words of Wonders:퍼즐 및 두뇌 단어 게임",
+      "developer": "Fugo Games",
+      "icon": "https://play-lh.googleusercontent.com/AbIaYcBgzemtIlN18HxXA1pE8SEY9d2yK133iqNYw1IwKaXSoUXLt3Z-yPbfOjIN2njt5mQ6qUHSyvKZOyQaHys=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.fugo.wow&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.kiwigames.happycitizen.gp",
+      "title": "해피 시티즌",
+      "developer": "LifeSim",
+      "icon": "https://play-lh.googleusercontent.com/9K5zi2_M16vmD5z-lHE4Smp4GDxm3Z4RpBOpJ_3jt8ZxMYI7p3fKLlUQCfkTpFqFV6s-VUlIRLaE-Wt7blCyfp8=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.kiwigames.happycitizen.gp&hl=ko&gl=KR",
       "discoveredDate": "2026-12-25",
       "isGame": true
     },
@@ -5232,15 +5252,6 @@
       "isGame": true
     },
     {
-      "appId": "com.gaijin.xom",
-      "title": "Crossout 모바일 - PvP 액션",
-      "developer": "Gaijin Distribution KFT",
-      "icon": "https://play-lh.googleusercontent.com/bt7JMYIJDQgQjkfGPCQomYgNbtNkkvME1xP1WuYouiDiia1BxNnQtq9esfUsTFFhA1H3OVl3j8_XICLkzBcakvM=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.gaijin.xom&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-23",
-      "isGame": true
-    },
-    {
       "appId": "com.allstarunion.nod",
       "title": "Nations of Darkness",
       "developer": "TCA GAMES STUDIO - FZCO",
@@ -5265,15 +5276,6 @@
       "icon": "https://play-lh.googleusercontent.com/cH7yJARfE_wJ2lXnrsKiXnpAdJlv5VNKWthRQdQ4bnOnYYZJjmuoX7inCu7MKGU6r2unnNG6VIIe0z9EXE_3=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.rubberbandgames.wobblylifev2&hl=ko&gl=KR",
       "discoveredDate": "2026-08-23",
-      "isGame": true
-    },
-    {
-      "appId": "com.oakever.zencolor",
-      "title": "Zen Color - 숫자별 색상",
-      "developer": "Oakever Games",
-      "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-22",
       "isGame": true
     },
     {
