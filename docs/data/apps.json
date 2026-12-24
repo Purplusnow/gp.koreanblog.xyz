@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:20:37.586Z",
+  "updatedAt": "2026-12-24T08:41:49.232Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2067,7 +2067,8 @@
     "com.mobirate.deadaheadgo",
     "find.tidy.house.sort.puzzle.game",
     "com.hariwn.legendofcivilizations",
-    "com.go7game.jewelclassic"
+    "com.go7game.jewelclassic",
+    "com.igg.android.castleclasharb"
   ],
   "items": [
     {
@@ -2085,6 +2086,15 @@
       "developer": "Go7Game",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYsaRsObkq-KwRdSSXcj5Ru3XnQLhWtxQSmeKmCJ7kfviwoHNpJ6FdRGvPMyJBgZjcNR6lnd7Q13OIPH5pSuEWAHpWlW6Id=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.go7game.jewelclassic&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-24",
+      "isGame": true
+    },
+    {
+      "appId": "com.igg.android.castleclasharb",
+      "title": "Castle Clash: حاكم العالم",
+      "developer": "IGG.COM",
+      "icon": "https://play-lh.googleusercontent.com/pvx874VeNicnU6bWpHo2rHLBA00Y_LS7DzsUirrPpU02IXhtVrxz4-7h3csSHXxGLpSxhcLqCl0xwzZ_L6NuHA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.igg.android.castleclasharb&hl=ko&gl=KR",
       "discoveredDate": "2026-12-24",
       "isGame": true
     },
@@ -5254,15 +5264,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.fskr.google",
-      "title": "포레스트 사이: 네버랜드​",
-      "developer": "Hifun Game",
-      "icon": "https://play-lh.googleusercontent.com/TuwNmZiR7tVRu56e9HD8K94k6VFY9Rz5bwP_lJ2Qwi5YTAq35Ilm5HDU4curtEP6Hatzd0nhSou0pKWxgOsIZSQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.fskr.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
