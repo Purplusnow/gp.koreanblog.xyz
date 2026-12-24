@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:34:26.626Z",
+  "updatedAt": "2026-12-24T01:20:37.586Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2065,9 +2065,29 @@
     "com.rawhand.pixelslash",
     "com.starform.metalstorm",
     "com.mobirate.deadaheadgo",
-    "find.tidy.house.sort.puzzle.game"
+    "find.tidy.house.sort.puzzle.game",
+    "com.hariwn.legendofcivilizations",
+    "com.go7game.jewelclassic"
   ],
   "items": [
+    {
+      "appId": "com.hariwn.legendofcivilizations",
+      "title": "포지 마스터 (Forge Master)",
+      "developer": "Lessmore GmbH",
+      "icon": "https://play-lh.googleusercontent.com/WGcdbzoUWweXOg3knrsZFyDCqODfblSjIsyDdsEnYot1DBdq4_p38QYN5z-vgS6LyphN5C8HPfSKQyEa6LGAUAk=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hariwn.legendofcivilizations&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-24",
+      "isGame": true
+    },
+    {
+      "appId": "com.go7game.jewelclassic",
+      "title": "Jewels Blast Dragon - Wi-Fi 없음",
+      "developer": "Go7Game",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYsaRsObkq-KwRdSSXcj5Ru3XnQLhWtxQSmeKmCJ7kfviwoHNpJ6FdRGvPMyJBgZjcNR6lnd7Q13OIPH5pSuEWAHpWlW6Id=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.go7game.jewelclassic&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-24",
+      "isGame": true
+    },
     {
       "appId": "com.mobirate.deadaheadgo",
       "title": "Dead Ahead: Roadside",
@@ -5234,24 +5254,6 @@
       "icon": "https://play-lh.googleusercontent.com/j_tm9DNbpZj3i5MrWSauB2xITNpSPE7tbN5rVSEoNdMzQiqHwrTicb3CAGJqda2FxJTR1A4V2yCbBrKoZCiuhQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.oakever.zencolor&hl=ko&gl=KR",
       "discoveredDate": "2026-08-22",
-      "isGame": true
-    },
-    {
-      "appId": "com.snapbreak.discounty",
-      "title": "Discounty: Supermarket Manager",
-      "developer": "Snapbreak",
-      "icon": "https://play-lh.googleusercontent.com/4gHKeXyq8TdmTLMpz_ybqtbRLaUwd3rIIYAQgqTm7XXV1zumBuZ5Lesplp9_gHDJuVlpK_GkazUhzO0twD2n=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.discounty&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
-      "isGame": true
-    },
-    {
-      "appId": "com.flaregames.zgs",
-      "title": "Zombie Gunship Survival",
-      "developer": "Flaregames",
-      "icon": "https://play-lh.googleusercontent.com/pcLGTbHOF1tMvlxja85Rb0TfxbmbkkV81JKUhfyaOuD7uSPcMg6HOifTacSWbxtZPvif8GgP_1Z0Ys9UO2x6cw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.flaregames.zgs&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-21",
       "isGame": true
     },
     {
