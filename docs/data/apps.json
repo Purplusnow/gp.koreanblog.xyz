@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:37:59.554Z",
+  "updatedAt": "2026-12-25T22:44:24.456Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2077,7 +2077,12 @@
     "com.virtualregatta",
     "com.wlxq.kr.gp",
     "com.snapbreak.strangercases",
-    "com.linecorp.LGRGS"
+    "com.linecorp.LGRGS",
+    "com.and.jdxy.kr",
+    "com.bandainamcoent.gundamblitzorder_ww",
+    "com.cle.catmergetown",
+    "com.gravity.ro15.google",
+    "com.funtaptic.craftcraft"
   ],
   "items": [
     {
@@ -2086,6 +2091,51 @@
       "developer": "LINE (LY Corporation)",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZsdtwOFA7a4kgbLTGlnEZxk9mcoipcDthROTFO3g-Ye1sl-Tt3v97wdZUZHsej5_NVvKH_N4vzZZzJPUC2upjsk2Arg=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGRGS&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
+    {
+      "appId": "com.and.jdxy.kr",
+      "title": "별빛의 여신: 방치형 RPG",
+      "developer": "BYTEFUN GAMES PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZCnC9dRSyyWTrQrZLa3-l2dvKS3TD0UiWb5079l1gi2j9A7HURXLqNeNOWeuwHFewDd4I2DoTZ5NLLN12cCsMPJl5UF-s=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.and.jdxy.kr&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
+    {
+      "appId": "com.bandainamcoent.gundamblitzorder_ww",
+      "title": "건담 블리츠 오더",
+      "developer": "Bandai Namco Entertainment Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ7V_zrH2ih4n-ZJQwQktsk8bBWKxZR69fVW9tsZvNPm_6MllRDAUr3cC2bpYv8Qxac1JsYH6l5b_X1gI1mrm9vWV_t9Q=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.gundamblitzorder_ww&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
+    {
+      "appId": "com.cle.catmergetown",
+      "title": "집사야 이게 머지?",
+      "developer": "Clegames Inc",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZmlSgl3YQhSCfB06r03TYlJGNh8ZgWwzISf11RJ9fP6KYJvnnL6EhZdC6u_lNP7cHAa3OXjNzQTwkQ7_pFv2xxpObg1R4=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.cle.catmergetown&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
+    {
+      "appId": "com.gravity.ro15.google",
+      "title": "라그나로크 온라인 PLUS+",
+      "developer": "GRAVITY Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/tQT2fwmpo9Uln0yodqEbS3psh3Zqsd2OarXiCFc0Xwrp6oyH86jO4fBAhbMInfZVJwnTgWDxcArUs8yyQS_rmw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.gravity.ro15.google&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
+    {
+      "appId": "com.funtaptic.craftcraft",
+      "title": "CraftCraft: 판타지 상인",
+      "developer": "Funtaptic",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYHcYo8loT--vvhFCOf8UZdkIttJfFv5E6LDEWQVUKVFfAWsMeQi76Fm6gFGainMEDzc-E1yXTH4tS9yIg3-cAj4XnORg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.funtaptic.craftcraft&hl=ko&gl=KR",
       "discoveredDate": "2026-12-26",
       "isGame": true
     },
@@ -5228,51 +5278,6 @@
       "icon": "https://play-lh.googleusercontent.com/gH5Gthsejk7l-7CvcqyU5jhAOSMuWANN-o49MFIwzvKDPKhxPKrxvtDdyHNHmTpJktcS80TqezPwHczv-bcSRQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.nvsgames.pt&hl=ko&gl=KR",
       "discoveredDate": "2026-08-29",
-      "isGame": true
-    },
-    {
-      "appId": "com.project.idle.cd",
-      "title": "Top Force: 탑 포스",
-      "developer": "Century Games Innovation Pte. Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/dIGYOhW1mwhxLLCti6-O-VQAL_5oz7yzyLkP5WJH80i6j3HWcaIOfTnJ-FaQC1tQ7DC2pR5BphwkZJ9tFQe_ag=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.project.idle.cd&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
-      "isGame": true
-    },
-    {
-      "appId": "com.OneTooManyHumans.IHerdEwe",
-      "title": "I Herd Ewe",
-      "developer": "1 2 Many Humans",
-      "icon": "https://play-lh.googleusercontent.com/nur2eofkQGRxkR_i3c-PvEfoDVttZTzIrKTCXpaikuB1OhJRz_UASMcj3UctGiqInkONhYSN30LQ7JnEDwk00w=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.OneTooManyHumans.IHerdEwe&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
-      "isGame": true
-    },
-    {
-      "appId": "com.bandainamcoent.bleach_mh_ww",
-      "title": "BLEACH Mirrors High",
-      "developer": "Bandai Namco Entertainment Inc.",
-      "icon": "https://play-lh.googleusercontent.com/jAZJA-_uGa3QZ6SyHWBnIlguj5xQ9r071KD58Waki5onby5f69MDZu2NheMvQpfq_uKiuMLZIJvGWHqtuu8oWg=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.bleach_mh_ww&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
-      "isGame": true
-    },
-    {
-      "appId": "com.deviloper.shadow.dungeon",
-      "title": "Shadow Dungeon: Roguelike Game",
-      "developer": "Deviloper Limited",
-      "icon": "https://play-lh.googleusercontent.com/0Junh184WJjW66_ZM4tUN_FaSboUZ8fkVL_77862mSqUVer9FRI3aehUvvepsYTMpEo7qaA9C913CnGcKpCHRA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.deviloper.shadow.dungeon&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
-      "isGame": true
-    },
-    {
-      "appId": "com.doghowlgames.trashgoblin",
-      "title": "Trash Goblin",
-      "developer": "Doghowl Games Ltd",
-      "icon": "https://play-lh.googleusercontent.com/amJRX_TXvNTlyyN-BhXt8ejIXSZ9EijBSbVuQfxSQUfvRvj5cYRiymtsKcsI_By8kOicsajxdhkBd-chzu4A=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.doghowlgames.trashgoblin&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
       "isGame": true
     },
     {
