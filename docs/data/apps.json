@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:24:27.672Z",
+  "updatedAt": "2026-12-25T10:14:52.187Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2073,7 +2073,10 @@
     "com.fugo.wow",
     "com.kiwigames.happycitizen.gp",
     "com.ig.mahjong.jam",
-    "in.playsimple.tripcross"
+    "in.playsimple.tripcross",
+    "com.virtualregatta",
+    "com.wlxq.kr.gp",
+    "com.snapbreak.strangercases"
   ],
   "items": [
     {
@@ -2118,6 +2121,33 @@
       "developer": "PlaySimple Games",
       "icon": "https://play-lh.googleusercontent.com/gGyfFIcsY40zad35leSjmeNazcKHj9n_AHCbMqsaYBXuEHnOfOOcvm_TrOi6tEnRxyf68aZQ7fg71rs9cn3xHQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=in.playsimple.tripcross&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.virtualregatta",
+      "title": "Virtual Regatta",
+      "developer": "Virtual Regatta SAS",
+      "icon": "https://play-lh.googleusercontent.com/g_uEmbHkQW6knqhyWeqeDZh2b075RKDjjcu5GRkH_l7i_aV8oQ78kb9nbcq7k6eStH-cvQUZFrknfyUfJKoj1A=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.virtualregatta&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.wlxq.kr.gp",
+      "title": "이 용병단 머지: 디펜스",
+      "developer": "DREAM CASTLE LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYUgBpPOqmmzs4ouJfAjfo7iFdv_iA57SO5oydX1378X1YAVREppjVI84w-l1dI34XBpBSqj_GWTGw_lBZjZNjbC3Ryzw5A=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.wlxq.kr.gp&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.snapbreak.strangercases",
+      "title": "Stranger Cases: Mystery Escape",
+      "developer": "Snapbreak",
+      "icon": "https://play-lh.googleusercontent.com/iRmS-k7BbtqMQyobQtu4IXXJleAivgmHpFlT0nyk75q5oEzJmOl-IJ_tXYNeStLFOzW_a182VFP6VAg1aLl4OQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.strangercases&hl=ko&gl=KR",
       "discoveredDate": "2026-12-25",
       "isGame": true
     },
@@ -5251,33 +5281,6 @@
       "icon": "https://play-lh.googleusercontent.com/ditfMKOtRRnASNxKnW7N2bmmA_lLIqkJvk4gs6hxLU8-Gxcg9-53Gysspw0qZukKEL1Et6Pf2cghBVKdm9vR=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.miHoYo.bh3korea&hl=ko&gl=KR",
       "discoveredDate": "2026-08-26",
-      "isGame": true
-    },
-    {
-      "appId": "com.swiftappskom.thewolfrpg",
-      "title": "더 울프: 애니멀 게임 (The Wolf)",
-      "developer": "Rage Quit Games Group",
-      "icon": "https://play-lh.googleusercontent.com/xCL9YFWywZCNJxncxLCSQmNGO4zSFcjEm1v_FSULjqqlQlg4FW_LVYW17Cr4_GWRqNEroS5ey8-U1oo5ispjaA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.swiftappskom.thewolfrpg&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-24",
-      "isGame": true
-    },
-    {
-      "appId": "com.hg.idleweaponshoptycoon.android",
-      "title": "아이들 무기  상점(Idle Weapon Shop)",
-      "developer": "Hello Games Team",
-      "icon": "https://play-lh.googleusercontent.com/PuXIvrJfeki4y8clpJ8Tgm_pIVOxRxgAH_oEcdgR3R2BqOZe_1N5mHZwRiTvgqnDmd1aNXojwxvBdqHAgc_HGA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.hg.idleweaponshoptycoon.android&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-24",
-      "isGame": true
-    },
-    {
-      "appId": "com.rubberbandgames.wobblylifev2",
-      "title": "Wobbly Life",
-      "developer": "Curve Games",
-      "icon": "https://play-lh.googleusercontent.com/cH7yJARfE_wJ2lXnrsKiXnpAdJlv5VNKWthRQdQ4bnOnYYZJjmuoX7inCu7MKGU6r2unnNG6VIIe0z9EXE_3=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.rubberbandgames.wobblylifev2&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-23",
       "isGame": true
     },
     {
