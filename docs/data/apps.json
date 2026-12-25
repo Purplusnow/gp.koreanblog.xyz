@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:56:30.143Z",
+  "updatedAt": "2026-12-25T02:24:27.672Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2071,7 +2071,9 @@
     "com.igg.android.castleclasharb",
     "com.igg.android.castleclashvn",
     "com.fugo.wow",
-    "com.kiwigames.happycitizen.gp"
+    "com.kiwigames.happycitizen.gp",
+    "com.ig.mahjong.jam",
+    "in.playsimple.tripcross"
   ],
   "items": [
     {
@@ -2098,6 +2100,24 @@
       "developer": "LifeSim",
       "icon": "https://play-lh.googleusercontent.com/9K5zi2_M16vmD5z-lHE4Smp4GDxm3Z4RpBOpJ_3jt8ZxMYI7p3fKLlUQCfkTpFqFV6s-VUlIRLaE-Wt7blCyfp8=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.kiwigames.happycitizen.gp&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "com.ig.mahjong.jam",
+      "title": "매치3 퍼즐 게임 (Mahjong Crush)",
+      "developer": "iKame Games - Zego Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZRv0PayqxJi7KsiMU8HBxE_ydOwUz2v_EPQESC0UFo8BFzoNFD2rUQ1Wxccq4CqJaXBj7Q-j4gA6C07blL_Pad4B2enaU=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.ig.mahjong.jam&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-25",
+      "isGame": true
+    },
+    {
+      "appId": "in.playsimple.tripcross",
+      "title": "Crossword Jam",
+      "developer": "PlaySimple Games",
+      "icon": "https://play-lh.googleusercontent.com/gGyfFIcsY40zad35leSjmeNazcKHj9n_AHCbMqsaYBXuEHnOfOOcvm_TrOi6tEnRxyf68aZQ7fg71rs9cn3xHQ=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=in.playsimple.tripcross&hl=ko&gl=KR",
       "discoveredDate": "2026-12-25",
       "isGame": true
     },
@@ -5249,24 +5269,6 @@
       "icon": "https://play-lh.googleusercontent.com/PuXIvrJfeki4y8clpJ8Tgm_pIVOxRxgAH_oEcdgR3R2BqOZe_1N5mHZwRiTvgqnDmd1aNXojwxvBdqHAgc_HGA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.hg.idleweaponshoptycoon.android&hl=ko&gl=KR",
       "discoveredDate": "2026-08-24",
-      "isGame": true
-    },
-    {
-      "appId": "com.allstarunion.nod",
-      "title": "Nations of Darkness",
-      "developer": "TCA GAMES STUDIO - FZCO",
-      "icon": "https://play-lh.googleusercontent.com/3LeXZLZaX-J3g2DYZWYV_akAA55NjcJSI47hj3ATMsSHnur41yozaTrPnWxW1AXqvrNbi6H-xQTAof_WCWzL_w=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.allstarunion.nod&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-23",
-      "isGame": true
-    },
-    {
-      "appId": "com.jedigames.p20.googleplay",
-      "title": "짐의강산-백년의 흥망성쇠가 눈에 선하다",
-      "developer": "BEKKO GAMES",
-      "icon": "https://play-lh.googleusercontent.com/gOkCxbgRlI8vDDtylCC0Sdz6xMGgAFnJwRomNPBtpkE6p1-0ecOFgVgMI5iiA7ZXv5S8ye-G2UBjRIyqfWE1=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.jedigames.p20.googleplay&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-23",
       "isGame": true
     },
     {
