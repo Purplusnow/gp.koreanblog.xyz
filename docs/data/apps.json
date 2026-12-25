@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:14:52.187Z",
+  "updatedAt": "2026-12-25T17:37:59.554Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2076,9 +2076,19 @@
     "in.playsimple.tripcross",
     "com.virtualregatta",
     "com.wlxq.kr.gp",
-    "com.snapbreak.strangercases"
+    "com.snapbreak.strangercases",
+    "com.linecorp.LGRGS"
   ],
   "items": [
+    {
+      "appId": "com.linecorp.LGRGS",
+      "title": "LINE 레인저스 x `나의 히어로 아카데미아` 콜라보",
+      "developer": "LINE (LY Corporation)",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZZsdtwOFA7a4kgbLTGlnEZxk9mcoipcDthROTFO3g-Ye1sl-Tt3v97wdZUZHsej5_NVvKH_N4vzZZzJPUC2upjsk2Arg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGRGS&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-26",
+      "isGame": true
+    },
     {
       "appId": "com.igg.android.castleclashvn",
       "title": "Castle Clash - Quyết Chiến",
@@ -5272,15 +5282,6 @@
       "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko&gl=KR",
       "discoveredDate": "2026-08-28",
-      "isGame": true
-    },
-    {
-      "appId": "com.miHoYo.bh3korea",
-      "title": "붕괴3rd",
-      "developer": "COGNOSPHERE PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/ditfMKOtRRnASNxKnW7N2bmmA_lLIqkJvk4gs6hxLU8-Gxcg9-53Gysspw0qZukKEL1Et6Pf2cghBVKdm9vR=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.miHoYo.bh3korea&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-26",
       "isGame": true
     },
     {
