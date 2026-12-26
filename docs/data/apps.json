@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:14:55.549Z",
+  "updatedAt": "2026-12-26T20:46:09.046Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2082,9 +2082,29 @@
     "com.bandainamcoent.gundamblitzorder_ww",
     "com.cle.catmergetown",
     "com.gravity.ro15.google",
-    "com.funtaptic.craftcraft"
+    "com.funtaptic.craftcraft",
+    "com.lavalabs.horderush",
+    "com.openew.monster"
   ],
   "items": [
+    {
+      "appId": "com.lavalabs.horderush",
+      "title": "Horde Rush",
+      "developer": "LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ",
+      "icon": "https://play-lh.googleusercontent.com/khVrwiVsh8__1enCIUHDrDUO_PyknfTmSqVR221ZvU89aWoFh3lElF0dhrJ75sDxoVwoNmyWo3qxQSNFeQPA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.lavalabs.horderush&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-27",
+      "isGame": true
+    },
+    {
+      "appId": "com.openew.monster",
+      "title": "괴물은 죽어야 해!",
+      "developer": "Habby",
+      "icon": "https://play-lh.googleusercontent.com/QS19YCYB5Z9QXQb45NIGQBgf763GbhQh3DS5nc9G6oPXMP-6_RFvOU2q3ipF9og3nAYLK4vZSRBGdAeRVM36VA=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-27",
+      "isGame": true
+    },
     {
       "appId": "com.linecorp.LGRGS",
       "title": "LINE 레인저스 x `나의 히어로 아카데미아` 콜라보",
@@ -5254,15 +5274,6 @@
       "isGame": true
     },
     {
-      "appId": "com.orienjoy.heroland.kr",
-      "title": "히어로 랜드M",
-      "developer": "Orienjoy International Company Limited",
-      "icon": "https://play-lh.googleusercontent.com/S4_WFt9oWp_UPVqTtqSwfE8RP4s9VixhUgrtZx3TgSHI9KwgU0B9QJC9RNMhnRRcU7ZVrx5eO0t0kNg7k1F6L4Y=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.orienjoy.heroland.kr&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-29",
-      "isGame": true
-    },
-    {
       "appId": "com.backflipstudios.android.dragonvale",
       "title": "DragonVale",
       "developer": "Deca Games",
@@ -5278,15 +5289,6 @@
       "icon": "https://play-lh.googleusercontent.com/gH5Gthsejk7l-7CvcqyU5jhAOSMuWANN-o49MFIwzvKDPKhxPKrxvtDdyHNHmTpJktcS80TqezPwHczv-bcSRQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.nvsgames.pt&hl=ko&gl=KR",
       "discoveredDate": "2026-08-29",
-      "isGame": true
-    },
-    {
-      "appId": "com.elementagames.silverpalace.google",
-      "title": "실버 팰리스",
-      "developer": "Elementa Games",
-      "icon": "https://play-lh.googleusercontent.com/MtgEUppacG78tdQOmd8BfkKCNmK0XsMjO1BNU-cD4hfbbBU1vnfK0Iqieblr8n6eHoG4Ipmls4pUrL1_rQFxYw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-28",
       "isGame": true
     },
     {
