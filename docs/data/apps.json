@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:46:09.046Z",
+  "updatedAt": "2026-12-27T00:33:55.910Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2084,7 +2084,8 @@
     "com.gravity.ro15.google",
     "com.funtaptic.craftcraft",
     "com.lavalabs.horderush",
-    "com.openew.monster"
+    "com.openew.monster",
+    "com.Gameplete.CardFantasyPremium"
   ],
   "items": [
     {
@@ -2102,6 +2103,15 @@
       "developer": "Habby",
       "icon": "https://play-lh.googleusercontent.com/QS19YCYB5Z9QXQb45NIGQBgf763GbhQh3DS5nc9G6oPXMP-6_RFvOU2q3ipF9og3nAYLK4vZSRBGdAeRVM36VA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.openew.monster&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-27",
+      "isGame": true
+    },
+    {
+      "appId": "com.Gameplete.CardFantasyPremium",
+      "title": "트리플판타지 프리미엄",
+      "developer": "Jamnamu",
+      "icon": "https://play-lh.googleusercontent.com/_seZ8W4TNzWjIiF1efQrgBwbWJ5pdQKQmByRY0jPqwBcfwVm0F5kfDV8mKRcG0HDqMUv5CT2aJ3g2f5kI9yFmvY=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.Gameplete.CardFantasyPremium&hl=ko&gl=KR",
       "discoveredDate": "2026-12-27",
       "isGame": true
     },
@@ -5271,15 +5281,6 @@
       "icon": "https://play-lh.googleusercontent.com/sFsfhl1nqormfI9O2cneMU-gjOQpI8n1NUVavYCqg3q3JMn1PI7SN0tQeeYit1rEpLRULcTMFL_ylEc43hE6Og=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.cww.laststronghold&hl=ko&gl=KR",
       "discoveredDate": "2026-08-30",
-      "isGame": true
-    },
-    {
-      "appId": "com.backflipstudios.android.dragonvale",
-      "title": "DragonVale",
-      "developer": "Deca Games",
-      "icon": "https://play-lh.googleusercontent.com/KmSfBEub5wFzHVujJlkA4F9MFac8U0JIdW-BUQPHhT1yfDfAEAyeGGVjO3Zxsnh-7dApscG9ziJZnevWDXtABQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.backflipstudios.android.dragonvale&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-29",
       "isGame": true
     },
     {
