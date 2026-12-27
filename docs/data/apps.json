@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:01:13.994Z",
+  "updatedAt": "2026-12-27T14:25:46.995Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2085,7 +2085,9 @@
     "com.funtaptic.craftcraft",
     "com.lavalabs.horderush",
     "com.openew.monster",
-    "com.Gameplete.CardFantasyPremium"
+    "com.Gameplete.CardFantasyPremium",
+    "com.thunderful.replaced4mobile",
+    "com.mobsmile.coinbounce"
   ],
   "items": [
     {
@@ -2112,6 +2114,24 @@
       "developer": "Jamnamu",
       "icon": "https://play-lh.googleusercontent.com/_seZ8W4TNzWjIiF1efQrgBwbWJ5pdQKQmByRY0jPqwBcfwVm0F5kfDV8mKRcG0HDqMUv5CT2aJ3g2f5kI9yFmvY=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.Gameplete.CardFantasyPremium&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-27",
+      "isGame": true
+    },
+    {
+      "appId": "com.thunderful.replaced4mobile",
+      "title": "REPLACED",
+      "developer": "Atari, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaU7RdIQESsvsapwZsA4h_XN-Z0wYo41EDTlIVcClOWIFw2zwGotJZym7d_6FLKXeGqBrD9FstDhk6CTAXz_uns1Jd193mh=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-27",
+      "isGame": true
+    },
+    {
+      "appId": "com.mobsmile.coinbounce",
+      "title": "Coin Bounce",
+      "developer": "Mobsmile Games AS",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaHspw38j6zKj8E7OLjcZyX89ZbpAYvYHxzLDkibLex5sHFGUsXPVbt3uhz0M0qDvliVEYFuFRdMaPeRL_Q8dxeBbauXLn7=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce&hl=ko&gl=KR",
       "discoveredDate": "2026-12-27",
       "isGame": true
     },
@@ -5266,30 +5286,12 @@
       "isGame": true
     },
     {
-      "appId": "com.justdesserts.global",
-      "title": "치명적 달콤함: 리벤지&머지",
-      "developer": "Century Games Innovation Pte. Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/q_KROSDAhT4UgCR7Y11CqDdIAg2A1m8GTJTo2sPJnobwDZuRyC_Gvyyx71nreHPaH5WrxM4PwZ3lTsCYhuw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.justdesserts.global&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-30",
-      "isGame": true
-    },
-    {
       "appId": "com.cww.laststronghold",
       "title": "최후의 거점 (Last Stronghold)",
       "developer": "SayGames Ltd",
       "icon": "https://play-lh.googleusercontent.com/sFsfhl1nqormfI9O2cneMU-gjOQpI8n1NUVavYCqg3q3JMn1PI7SN0tQeeYit1rEpLRULcTMFL_ylEc43hE6Og=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.cww.laststronghold&hl=ko&gl=KR",
       "discoveredDate": "2026-08-30",
-      "isGame": true
-    },
-    {
-      "appId": "com.nvsgames.pt",
-      "title": "플랜츠 온 파이어",
-      "developer": "Nuverse Games",
-      "icon": "https://play-lh.googleusercontent.com/gH5Gthsejk7l-7CvcqyU5jhAOSMuWANN-o49MFIwzvKDPKhxPKrxvtDdyHNHmTpJktcS80TqezPwHczv-bcSRQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.nvsgames.pt&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-29",
       "isGame": true
     },
     {
