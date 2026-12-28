@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:59:28.568Z",
+  "updatedAt": "2026-12-28T16:18:44.407Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2087,9 +2087,19 @@
     "com.openew.monster",
     "com.Gameplete.CardFantasyPremium",
     "com.thunderful.replaced4mobile",
-    "com.mobsmile.coinbounce"
+    "com.mobsmile.coinbounce",
+    "com.coregames.duskofdragons"
   ],
   "items": [
+    {
+      "appId": "com.coregames.duskofdragons",
+      "title": "Dusk of Dragons: Survivors",
+      "developer": "COREGAMES PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/sdBaYi_IYeU-VNSIabqQTQeG0X4CZDP4F4RYZmZCzLYRVwb_Og0fwHQIRxLDq4lzc3a7ps2SD2RPYjifNtlS=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.coregames.duskofdragons&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-29",
+      "isGame": true
+    },
     {
       "appId": "com.lavalabs.horderush",
       "title": "Horde Rush",
@@ -5283,15 +5293,6 @@
       "icon": "https://play-lh.googleusercontent.com/0qT0ThqFSQG9fzX-wV4VqFfPmkH_Bc7rd3ujwxDWaqyVvKaNHoqKLH5itokVDeWbRhq8MOQRz1TM_7HQiksPQQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.gemjam.exile.survival.pro.god.of.war.rpg.games.conan.exiles.last.nomad.barbarian.desert&hl=ko&gl=KR",
       "discoveredDate": "2026-08-31",
-      "isGame": true
-    },
-    {
-      "appId": "com.cww.laststronghold",
-      "title": "최후의 거점 (Last Stronghold)",
-      "developer": "SayGames Ltd",
-      "icon": "https://play-lh.googleusercontent.com/sFsfhl1nqormfI9O2cneMU-gjOQpI8n1NUVavYCqg3q3JMn1PI7SN0tQeeYit1rEpLRULcTMFL_ylEc43hE6Og=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.cww.laststronghold&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-30",
       "isGame": true
     },
     {
