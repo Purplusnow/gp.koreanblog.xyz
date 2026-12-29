@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:07:57.917Z",
+  "updatedAt": "2026-12-29T17:06:23.776Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2090,9 +2090,19 @@
     "com.mobsmile.coinbounce",
     "com.coregames.duskofdragons",
     "com.hybridparking.game",
-    "com.i89trillion.strategy.rising"
+    "com.i89trillion.strategy.rising",
+    "orc.horde.survival.tower.defense.td"
   ],
   "items": [
+    {
+      "appId": "orc.horde.survival.tower.defense.td",
+      "title": "Horde Alert: War Defense TD",
+      "developer": "ANTARES – Tower Defense & Strategy Games",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZiEMN-lmH3OtOQeXRcxZ0sS-pMDh2HPq5WBzkJ437vQKPXV3ibAGzdNMNxRh_VY0IwiAQ4q8GS0qWQX4sXYd5kO4p81Uo=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=orc.horde.survival.tower.defense.td&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-30",
+      "isGame": true
+    },
     {
       "appId": "com.coregames.duskofdragons",
       "title": "Dusk of Dragons: Survivors",
@@ -5286,15 +5296,6 @@
       "icon": "https://play-lh.googleusercontent.com/mvTNdrsMzaeieEWzy_ts9QnXlSi7SoAIBvJhpP1v-L7uOVwYPXTKI178--ffV1MPtZT6YWYiVQ7rAJz161-RGg=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.nvsgames.snap&hl=ko&gl=KR",
       "discoveredDate": "2026-09-01",
-      "isGame": true
-    },
-    {
-      "appId": "com.gemjam.exile.survival.pro.god.of.war.rpg.games.conan.exiles.last.nomad.barbarian.desert",
-      "title": "Exile: Wasteland Survival PRO",
-      "developer": "Gem Jam",
-      "icon": "https://play-lh.googleusercontent.com/0qT0ThqFSQG9fzX-wV4VqFfPmkH_Bc7rd3ujwxDWaqyVvKaNHoqKLH5itokVDeWbRhq8MOQRz1TM_7HQiksPQQ=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.gemjam.exile.survival.pro.god.of.war.rpg.games.conan.exiles.last.nomad.barbarian.desert&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-31",
       "isGame": true
     },
     {
