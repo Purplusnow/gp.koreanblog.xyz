@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:58:15.124Z",
+  "updatedAt": "2026-12-29T08:07:57.917Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2088,7 +2088,9 @@
     "com.Gameplete.CardFantasyPremium",
     "com.thunderful.replaced4mobile",
     "com.mobsmile.coinbounce",
-    "com.coregames.duskofdragons"
+    "com.coregames.duskofdragons",
+    "com.hybridparking.game",
+    "com.i89trillion.strategy.rising"
   ],
   "items": [
     {
@@ -2097,6 +2099,24 @@
       "developer": "COREGAMES PTE. LTD.",
       "icon": "https://play-lh.googleusercontent.com/sdBaYi_IYeU-VNSIabqQTQeG0X4CZDP4F4RYZmZCzLYRVwb_Og0fwHQIRxLDq4lzc3a7ps2SD2RPYjifNtlS=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.coregames.duskofdragons&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-29",
+      "isGame": true
+    },
+    {
+      "appId": "com.hybridparking.game",
+      "title": "Roadside Empire: 주유소 경영 타이쿤",
+      "developer": "Highcore Labs LLC",
+      "icon": "https://play-lh.googleusercontent.com/q-Q8NgMgWtKOFil2KoN_I6zqEix9zPDbIAEvkNjvCp7eeapt9vFk-1uUfuF3VAboV98puqWWeov-CboHXlh3=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hybridparking.game&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-29",
+      "isGame": true
+    },
+    {
+      "appId": "com.i89trillion.strategy.rising",
+      "title": "War Inc: Rising",
+      "developer": "Fastone Games",
+      "icon": "https://play-lh.googleusercontent.com/HU9RT85EFfwnjVG8CpFODkF-4NRetaceHl461xUQ8iPgfq0DFLpF3en-IGa0uiu2hpiixOkCavtOBwuuNfYhskc=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.i89trillion.strategy.rising&hl=ko&gl=KR",
       "discoveredDate": "2026-12-29",
       "isGame": true
     },
@@ -5266,24 +5286,6 @@
       "icon": "https://play-lh.googleusercontent.com/mvTNdrsMzaeieEWzy_ts9QnXlSi7SoAIBvJhpP1v-L7uOVwYPXTKI178--ffV1MPtZT6YWYiVQ7rAJz161-RGg=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.nvsgames.snap&hl=ko&gl=KR",
       "discoveredDate": "2026-09-01",
-      "isGame": true
-    },
-    {
-      "appId": "com.pool3d.eightball.classic.billiards",
-      "title": "클래식 풀 3D - 8볼",
-      "developer": "C.C.T Games",
-      "icon": "https://play-lh.googleusercontent.com/401_itRu07i8AkqC3I2mdcexto1tGyEtme2V0ZiFa6cOP3TzsegqKZ6NLIkk9Z-w-5AP9I1dy5k52GpietbThA=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.pool3d.eightball.classic.billiards&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-31",
-      "isGame": true
-    },
-    {
-      "appId": "com.hermes.p6gameos",
-      "title": "CoA: 아틀란의 크리스탈",
-      "developer": "Nuverse Games",
-      "icon": "https://play-lh.googleusercontent.com/aMDcx-jJ1g5LpJHe2Qvsn1-vrCsO3YDnXtrTQJcjJxnPTsuEZF34zDQpxqbJ76OhkWL3zh6Dskyz-slhN2yDQw=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.hermes.p6gameos&hl=ko&gl=KR",
-      "discoveredDate": "2026-08-31",
       "isGame": true
     },
     {
