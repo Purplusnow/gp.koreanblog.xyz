@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:25:56.032Z",
+  "updatedAt": "2026-12-30T05:59:49.197Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2091,7 +2091,8 @@
     "com.coregames.duskofdragons",
     "com.hybridparking.game",
     "com.i89trillion.strategy.rising",
-    "orc.horde.survival.tower.defense.td"
+    "orc.horde.survival.tower.defense.td",
+    "com.pdd.sfungames"
   ],
   "items": [
     {
@@ -2100,6 +2101,15 @@
       "developer": "ANTARES – Tower Defense & Strategy Games",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZiEMN-lmH3OtOQeXRcxZ0sS-pMDh2HPq5WBzkJ437vQKPXV3ibAGzdNMNxRh_VY0IwiAQ4q8GS0qWQX4sXYd5kO4p81Uo=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=orc.horde.survival.tower.defense.td&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-30",
+      "isGame": true
+    },
+    {
+      "appId": "com.pdd.sfungames",
+      "title": "공룡 발굴 타이쿤",
+      "developer": "SFungames",
+      "icon": "https://play-lh.googleusercontent.com/UTCNAnf1ig7iamaUzO_-9PHpVbMcziY1_F1M05spbTK0ORdJz55FSNuiOzribYCcrMeEbq4T9xgoXstrIowfkw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.pdd.sfungames&hl=ko&gl=KR",
       "discoveredDate": "2026-12-30",
       "isGame": true
     },
@@ -5287,15 +5297,6 @@
       "icon": "https://play-lh.googleusercontent.com/ycNr_s-0DgMrZKd_xZqajxS7TqdN3JDcACsah-UjVCtJBBmVGLVZW3kgyg70iQydQ9obb45Z6VvNH4LkFdFt-A=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.ankama.dofustouch&hl=ko&gl=KR",
       "discoveredDate": "2026-09-02",
-      "isGame": true
-    },
-    {
-      "appId": "com.nvsgames.snap",
-      "title": "마블스냅",
-      "developer": "Second Dinner",
-      "icon": "https://play-lh.googleusercontent.com/mvTNdrsMzaeieEWzy_ts9QnXlSi7SoAIBvJhpP1v-L7uOVwYPXTKI178--ffV1MPtZT6YWYiVQ7rAJz161-RGg=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.nvsgames.snap&hl=ko&gl=KR",
-      "discoveredDate": "2026-09-01",
       "isGame": true
     },
     {
