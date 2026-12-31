@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:49:21.352Z",
+  "updatedAt": "2026-12-31T23:26:10.427Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2093,9 +2093,19 @@
     "com.i89trillion.strategy.rising",
     "orc.horde.survival.tower.defense.td",
     "com.pdd.sfungames",
-    "com.ig.fish.up.match"
+    "com.ig.fish.up.match",
+    "com.hutchgames.cccg"
   ],
   "items": [
+    {
+      "appId": "com.hutchgames.cccg",
+      "title": "Top Drives - 자동차 레이싱 배틀",
+      "developer": "Hutch Games",
+      "icon": "https://play-lh.googleusercontent.com/FuUrpAgnQpdcpFOCWEa08IqHwHo1biU7bdQ5SPgdigYEMMzZFTnjqwXWwWHIDzC0-vPcFRGG9vloY5YKCWowEw=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.hutchgames.cccg&hl=ko&gl=KR",
+      "discoveredDate": "2027-01-01",
+      "isGame": true
+    },
     {
       "appId": "com.ig.fish.up.match",
       "title": "Fish Up!: 물멍 물고기 퍼즐",
@@ -5226,15 +5236,6 @@
       "icon": "https://play-lh.googleusercontent.com/XNbBzbCDqNNudZJjzj0GzGWkfBMSg1puQi0o8tiuB9NmaR0RMDjdtznlpT02QJMt4roCKwMhVamTZu-XzlI-rQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.sorting.games.match3d.goods.triple.puzzle&hl=ko&gl=KR",
       "discoveredDate": "2026-09-05",
-      "isGame": true
-    },
-    {
-      "appId": "com.netflix.NGP.BloonsTDSix",
-      "title": "블룬스 TD 6 NETFLIX",
-      "developer": "Netflix, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/3a85dIAqyfTjxeGDeyJkXNgFvY6CIT8w9Ms4Gfmt4XYttEDuK4mVHwIpyCzsn-FXe2D-dQ6G1dDbTUmEbmzsK5k=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.netflix.NGP.BloonsTDSix&hl=ko&gl=KR",
-      "discoveredDate": "2026-09-04",
       "isGame": true
     },
     {
