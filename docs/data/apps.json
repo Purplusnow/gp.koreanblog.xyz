@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:42:21.685Z",
+  "updatedAt": "2026-12-31T01:37:22.670Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2092,9 +2092,19 @@
     "com.hybridparking.game",
     "com.i89trillion.strategy.rising",
     "orc.horde.survival.tower.defense.td",
-    "com.pdd.sfungames"
+    "com.pdd.sfungames",
+    "com.ig.fish.up.match"
   ],
   "items": [
+    {
+      "appId": "com.ig.fish.up.match",
+      "title": "Fish Up!: 물멍 물고기 퍼즐",
+      "developer": "iKame Games - Zego Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb9blhhzqlbXc2MAdYXX8Ou2VzZJNWZgovvfTYztVdIq0GdLkQhnFTGlbg5Gu4DftwP3wj6h29wg2zME9E_MAQBV6ElTbg=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.ig.fish.up.match&hl=ko&gl=KR",
+      "discoveredDate": "2026-12-31",
+      "isGame": true
+    },
     {
       "appId": "orc.horde.survival.tower.defense.td",
       "title": "Horde Alert: War Defense TD",
@@ -5288,15 +5298,6 @@
       "icon": "https://play-lh.googleusercontent.com/ycBVRKg2Iid5JSZg7B1qZuahcGGghsLkLZMAyanohqKr4f1IbT7UmzxXn5VVoDnh4Mp_D0RTeMR_Y6lLdpdhAA=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.rbx.wildwestcity.android&hl=ko&gl=KR",
       "discoveredDate": "2026-09-04",
-      "isGame": true
-    },
-    {
-      "appId": "com.ankama.dofustouch",
-      "title": "DOFUS Touch – 온라인 MMORPG",
-      "developer": "ANKAMA GAMES",
-      "icon": "https://play-lh.googleusercontent.com/ycNr_s-0DgMrZKd_xZqajxS7TqdN3JDcACsah-UjVCtJBBmVGLVZW3kgyg70iQydQ9obb45Z6VvNH4LkFdFt-A=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.ankama.dofustouch&hl=ko&gl=KR",
-      "discoveredDate": "2026-09-02",
       "isGame": true
     },
     {
