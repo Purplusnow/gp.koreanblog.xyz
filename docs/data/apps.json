@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:33:45.278Z",
+  "updatedAt": "2027-01-01T15:44:26.014Z",
   "seenAppIds": [
     "bubbleshooter.orig",
     "com.goblins.idle.merge.game",
@@ -2094,9 +2094,19 @@
     "orc.horde.survival.tower.defense.td",
     "com.pdd.sfungames",
     "com.ig.fish.up.match",
-    "com.hutchgames.cccg"
+    "com.hutchgames.cccg",
+    "com.StellarWind.StellarWindIdle"
   ],
   "items": [
+    {
+      "appId": "com.StellarWind.StellarWindIdle",
+      "title": "Stellar Wind Idle: Space RPG",
+      "developer": "Entropy Games Studio",
+      "icon": "https://play-lh.googleusercontent.com/gCr2Fu8QjI1mZcv9bJdVb9hyXYSLyz9PPJYQG-CpmzvaiYK2am2murnJq24h7_bxq62VCk5oEn7ROoDGE0J_=s0-br30",
+      "url": "https://play.google.com/store/apps/details?id=com.StellarWind.StellarWindIdle&hl=ko&gl=KR",
+      "discoveredDate": "2027-01-02",
+      "isGame": true
+    },
     {
       "appId": "com.hutchgames.cccg",
       "title": "Top Drives - 자동차 레이싱 배틀",
@@ -5236,15 +5246,6 @@
       "icon": "https://play-lh.googleusercontent.com/XNbBzbCDqNNudZJjzj0GzGWkfBMSg1puQi0o8tiuB9NmaR0RMDjdtznlpT02QJMt4roCKwMhVamTZu-XzlI-rQ=s0-br30",
       "url": "https://play.google.com/store/apps/details?id=com.sorting.games.match3d.goods.triple.puzzle&hl=ko&gl=KR",
       "discoveredDate": "2026-09-05",
-      "isGame": true
-    },
-    {
-      "appId": "com.boddle.learning",
-      "title": "Boddle: Math & Reading Game",
-      "developer": "Boddle",
-      "icon": "https://play-lh.googleusercontent.com/cLAzBcnYAoq9LMCOJbFRWXMF3M_C9UdYAiw4aCZ_VTr8W85-29tHLLIkuqbFV3xkOq93GUWjaFOfSsnakE6_Ew=s0-br30",
-      "url": "https://play.google.com/store/apps/details?id=com.boddle.learning&hl=ko&gl=KR",
-      "discoveredDate": "2026-09-04",
       "isGame": true
     },
     {
